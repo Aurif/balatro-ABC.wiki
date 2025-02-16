@@ -28,7 +28,7 @@
 # Localization
 
 ### `:description()`
-*<description not given>*
+*\<description not given>*
 <br><br>
 
 ### `:credit_original_art(artist: string)`
@@ -60,12 +60,12 @@ If no buy price was set, sets it randomly in range [8-10].
 <br><br>
 
 ### `:variables(vars: V)`
-*<description not given>*
+*\<description not given>*
 - `vars: V`
 <br><br>
 
 ### `:calculate(calculate: function)`
-*<description not given>*
+*\<description not given>*
 - `calculate: function`
 <br><br>
 
