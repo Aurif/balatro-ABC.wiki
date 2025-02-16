@@ -6,7 +6,6 @@
 <tr><td><a href="#credit_original_artartist-string" title="Adds a note crediting the original artist of the joker's sprite."><code>:credit_original_art(artist: string)</code></a></td> <td>Adds a note crediting the original artist of the joker's sprite.</td></tr>
 <tbody>
 
-
 <thead><tr><th colspan="2"><h3>Rarities</h3></th></tr></thead>
 <tbody>
 <tr><td><a href="#rarity_common" title="Sets rarity of the joker to common.&#10;If no buy price was set, sets it randomly in range [3-5]."><code>:rarity_common()</code></a></td> <td>Sets rarity of the joker to <strong>common</strong>.</td></tr>
@@ -16,11 +15,11 @@
 <tr><td><a href="#calculatecalculate-function" title=""><code>:calculate(calculate: function)</code></a></td> <td></td></tr>
 <tbody>
 
-
 <thead><tr><th colspan="2"><h3>Debug functions</h3></th></tr></thead>
 <tbody>
 <tr><td><a href="#debug_force_in_shop" title="Forces the card to always appear in the shop for the price of 0.&#10;For debugging purposes only."><code>:debug_force_in_shop()</code></a></td> <td>Forces the card to always appear in the shop for the price of 0.</td></tr>
 <tbody>
+<table>
 
 # Localization
 
