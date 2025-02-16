@@ -6,6 +6,7 @@
 <table role="table">
 <thead><tr><th colspan="2"><h3>Base</h3></th></tr></thead>
 <tbody>
+<tr><td><a href="#ABCJokername" title="Starts definition of a new joker.&#10;Must be ended with :register() to have any effect. Sprites for the joker must be placed in assets/1x/j_<mod_prefix>_<name>.png and assets/2x/j_<mod_prefix>_<name>.png (so, if joker's name is &quot;Checkered Joker&quot; and mod's prefix is &quot;ari_rand&quot;, the path will be assets/1x/j_ari_rand_checkered_joker.png)."><code>ABC.Joker(name)</code></a></td> <td>Starts definition of a new joker.</td></tr>
 <tr><td><a href="#variablesvariables" title="Defines joker's variable types and initial values."><code>:variables(variables)</code></a></td> <td>Defines joker's variable types and initial values.</td></tr>
 <tr><td><a href="#descriptiondescription" title="Sets joker's in-game description."><code>:description(description)</code></a></td> <td>Sets joker's in-game description.</td></tr>
 <tr><td><a href="#calculatecalculate" title="Defines the calculate function responsible for effects of the joker.&#10;See Steamodded API for more details on calculate functions."><code>:calculate(calculate)</code></a></td> <td>Defines the calculate function responsible for effects of the joker.</td></tr>
@@ -31,6 +32,14 @@
 </table>
 
 # Base
+
+### `ABC.Joker(name)`
+Starts definition of a new joker.\
+Must be ended with `:register()` to have any effect. Sprites for the joker must be placed in `assets/1x/j_<mod_prefix>_<name>.png` and `assets/2x/j_<mod_prefix>_<name>.png` (so, if joker's name is "Checkered Joker" and mod's prefix is "ari_rand", the path will be `assets/1x/j_ari_rand_checkered_joker.png`).
+- `name: string` - In-game name of the joker.
+
+[Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/checkered_joker.lua)
+<br><br>
 
 ### `:variables(variables)`
 Defines joker's variable types and initial values.
