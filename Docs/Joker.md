@@ -6,9 +6,9 @@
 <table role="table">
 <thead><tr><th colspan="2"><h3>Base</h3></th></tr></thead>
 <tbody>
-<tr><td><a href="#variablesvariables-string-stringnumberABCVAR" title="Defines joker's variable types and initial values."><code>:variables(variables: {[string]: string|number|ABC.VAR})</code></a></td> <td>Defines joker's variable types and initial values.</td></tr>
-<tr><td><a href="#descriptiondescription-string" title="Sets joker's in-game description."><code>:description(description: string[])</code></a></td> <td>Sets joker's in-game description.</td></tr>
-<tr><td><a href="#calculatecalculate-function" title="Defines the calculate function responsible for effects of the joker.&#10;See [Steamodded API](https://github.com/Steamodded/smods/wiki/calculate_functions) for more details on calculate functions."><code>:calculate(calculate: function)</code></a></td> <td>Defines the calculate function responsible for effects of the joker.</td></tr>
+<tr><td><a href="#variablesvariables" title="Defines joker's variable types and initial values."><code>:variables(variables)</code></a></td> <td>Defines joker's variable types and initial values.</td></tr>
+<tr><td><a href="#descriptiondescription" title="Sets joker's in-game description."><code>:description(description)</code></a></td> <td>Sets joker's in-game description.</td></tr>
+<tr><td><a href="#calculatecalculate" title="Defines the calculate function responsible for effects of the joker.&#10;See [Steamodded API](https://github.com/Steamodded/smods/wiki/calculate_functions) for more details on calculate functions."><code>:calculate(calculate)</code></a></td> <td>Defines the calculate function responsible for effects of the joker.</td></tr>
 <tr><td><a href="#register" title="Actually creates the joker.&#10;Must be used at the end of very joker definition."><code>:register()</code></a></td> <td>Actually creates the joker.</td></tr>
 </tbody>
 
@@ -21,7 +21,7 @@
 
 <thead><tr><th colspan="2"><h3>Notes</h3></th></tr></thead>
 <tbody>
-<tr><td><a href="#credit_original_artartist-string" title="Adds a note crediting the artist of the joker's original sprite."><code>:credit_original_art(artist: string)</code></a></td> <td>Adds a note crediting the artist of the joker's original sprite.</td></tr>
+<tr><td><a href="#credit_original_artartist" title="Adds a note crediting the artist of the joker's original sprite."><code>:credit_original_art(artist)</code></a></td> <td>Adds a note crediting the artist of the joker's original sprite.</td></tr>
 </tbody>
 
 <thead><tr><th colspan="2"><h3>Debug functions</h3></th></tr></thead>
@@ -32,26 +32,26 @@
 
 # Base
 
-### `:variables(variables: {[string]: string|number|ABC.VAR})`
+### `:variables(variables)`
 Defines joker's variable types and initial values.
-
-[Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/electrician.lua)
 - `variables: {[string]: string|number|ABC.VAR}` - A dictionary, with keys being variable names, and values being their initial values. When dealing with variables that aren't numbers or strings it is <u>highly recommended</u> to use ABC's variable classes.
-<br><br>
-
-### `:description(description: string[])`
-Sets joker's in-game description.
 
 [Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/electrician.lua)
-- `description: string[]` - In-game description, with each list element being a new line. Variable values can be inserted by using `#variable_name#`.
 <br><br>
 
-### `:calculate(calculate: function)`
+### `:description(description)`
+Sets joker's in-game description.
+- `description: string[]` - In-game description, with each list element being a new line. Variable values can be inserted by using `#variable_name#`.
+
+[Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/electrician.lua)
+<br><br>
+
+### `:calculate(calculate)`
 Defines the calculate function responsible for effects of the joker.\
 See [Steamodded API](https://github.com/Steamodded/smods/wiki/calculate_functions) for more details on calculate functions.
+- `calculate: function` - The calculate function. First three parameters (`self`, `card`, `context`) correspond to the definitions from [Steamodded API](https://github.com/Steamodded/smods/wiki/calculate_functions). The fourth parameter is the CalculateUtil class provided by ABC.
 
 [Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/electrician.lua)
-- `calculate: function` - The calculate function. First three parameters (`self`, `card`, `context`) correspond to the definitions from [Steamodded API](https://github.com/Steamodded/smods/wiki/calculate_functions). The fourth parameter is the CalculateUtil class provided by ABC.
 <br><br>
 
 ### `:register()`
@@ -84,11 +84,11 @@ If no buy price was set, sets it randomly in range [8-10].
 
 # Notes
 
-### `:credit_original_art(artist: string)`
+### `:credit_original_art(artist)`
 Adds a note crediting the artist of the joker's original sprite.
+- `artist: string` - Name of the artist to credit
 
 [Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Evolutions/jokers/j_chart.lua)
-- `artist: string` - Name of the artist to credit
 <br><br>
 
 # Debug functions
