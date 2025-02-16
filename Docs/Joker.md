@@ -1,0 +1,72 @@
+# Table of contents
+<table role="table">
+<thead><tr><th colspan="2"><h3>Localization</h3></th></tr></thead>
+<tbody>
+<tr><td><a href="#description" title=""><code>:description()</code></a></td> <td></td></tr>
+<tr><td><a href="#credit_original_artartist-string" title="Adds a note crediting the original artist of the joker's sprite."><code>:credit_original_art(artist: string)</code></a></td> <td>Adds a note crediting the original artist of the joker's sprite.</td></tr>
+<tbody>
+
+
+<thead><tr><th colspan="2"><h3>Rarities</h3></th></tr></thead>
+<tbody>
+<tr><td><a href="#rarity_common" title="Sets rarity of the joker to common.&#10;If no buy price was set, sets it randomly in range [3-5]."><code>:rarity_common()</code></a></td> <td>Sets rarity of the joker to <strong>common</strong>.</td></tr>
+<tr><td><a href="#rarity_uncommon" title="Sets rarity of the joker to uncommon.&#10;If no buy price was set, sets it randomly in range [5-7]."><code>:rarity_uncommon()</code></a></td> <td>Sets rarity of the joker to <strong>uncommon</strong>.</td></tr>
+<tr><td><a href="#rarity_rare" title="Sets rarity of the joker to rare.&#10;If no buy price was set, sets it randomly in range [8-10]."><code>:rarity_rare()</code></a></td> <td>Sets rarity of the joker to <strong>rare</strong>.</td></tr>
+<tr><td><a href="#variablesvars-V" title=""><code>:variables(vars: V)</code></a></td> <td></td></tr>
+<tr><td><a href="#calculatecalculate-function" title=""><code>:calculate(calculate: function)</code></a></td> <td></td></tr>
+<tbody>
+
+
+<thead><tr><th colspan="2"><h3>Debug functions</h3></th></tr></thead>
+<tbody>
+<tr><td><a href="#debug_force_in_shop" title="Forces the card to always appear in the shop for the price of 0.&#10;For debugging purposes only."><code>:debug_force_in_shop()</code></a></td> <td>Forces the card to always appear in the shop for the price of 0.</td></tr>
+<tbody>
+
+# Localization
+
+### `:description()`
+
+<br><br>
+
+### `:credit_original_art(artist: string)`
+Adds a note crediting the original artist of the joker's sprite.
+
+[Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Evolutions/jokers/j_chart.lua)
+<br><br>
+
+# Rarities
+
+### `:rarity_common()`
+Sets rarity of the joker to **common**.\
+If no buy price was set, sets it randomly in range [3-5].
+
+[Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/checkered_joker.lua)
+<br><br>
+
+### `:rarity_uncommon()`
+Sets rarity of the joker to **uncommon**.\
+If no buy price was set, sets it randomly in range [5-7].
+<br><br>
+
+### `:rarity_rare()`
+Sets rarity of the joker to **rare**.\
+If no buy price was set, sets it randomly in range [8-10].
+
+[Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/electrician.lua)
+<br><br>
+
+### `:variables(vars: V)`
+
+<br><br>
+
+### `:calculate(calculate: function)`
+
+<br><br>
+
+# Debug functions
+
+### `:debug_force_in_shop()`
+Forces the card to always appear in the shop for the price of 0.\
+For debugging purposes only.
+<br><br>
+
