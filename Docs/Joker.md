@@ -8,7 +8,7 @@
 <tbody>
 <tr><td><a href="#variablesvariables" title="Defines joker's variable types and initial values."><code>:variables(variables)</code></a></td> <td>Defines joker's variable types and initial values.</td></tr>
 <tr><td><a href="#descriptiondescription" title="Sets joker's in-game description."><code>:description(description)</code></a></td> <td>Sets joker's in-game description.</td></tr>
-<tr><td><a href="#calculatecalculate" title="Defines the calculate function responsible for effects of the joker.&#10;See [Steamodded API](https://github.com/Steamodded/smods/wiki/calculate_functions) for more details on calculate functions."><code>:calculate(calculate)</code></a></td> <td>Defines the calculate function responsible for effects of the joker.</td></tr>
+<tr><td><a href="#calculatecalculate" title="Defines the calculate function responsible for effects of the joker.&#10;See Steamodded API for more details on calculate functions."><code>:calculate(calculate)</code></a></td> <td>Defines the calculate function responsible for effects of the joker.</td></tr>
 <tr><td><a href="#register" title="Actually creates the joker.&#10;Must be used at the end of very joker definition."><code>:register()</code></a></td> <td>Actually creates the joker.</td></tr>
 </tbody>
 
