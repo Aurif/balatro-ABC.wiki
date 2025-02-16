@@ -35,6 +35,7 @@
 Adds a note crediting the original artist of the joker's sprite.
 
 [Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Evolutions/jokers/j_chart.lua)
+- `artist: string` - Name of the artist to credit
 <br><br>
 
 # Rarities
@@ -60,10 +61,12 @@ If no buy price was set, sets it randomly in range [8-10].
 
 ### `:variables(vars: V)`
 
+- `vars: V` - 
 <br><br>
 
 ### `:calculate(calculate: function)`
 
+- `calculate: function` - 
 <br><br>
 
 # Debug functions
