@@ -6,8 +6,8 @@
 <table role="table">
 <thead><tr><th colspan="2"><h3>Localization</h3></th></tr></thead>
 <tbody>
-<tr><td><a href="#description" title=""><code>:description()</code></a></td> <td></td></tr>
-<tr><td><a href="#credit_original_artartist-string" title="Adds a note crediting the original artist of the joker's sprite."><code>:credit_original_art(artist: string)</code></a></td> <td>Adds a note crediting the original artist of the joker's sprite.</td></tr>
+<tr><td><a href="#descriptiondescription-unknown" title=""><code>:description(description: unknown)</code></a></td> <td></td></tr>
+<tr><td><a href="#credit_original_artartist-string" title="Adds a note crediting the artist of the joker's original sprite."><code>:credit_original_art(artist: string)</code></a></td> <td>Adds a note crediting the artist of the joker's original sprite.</td></tr>
 </tbody>
 
 <thead><tr><th colspan="2"><h3>Rarities</h3></th></tr></thead>
@@ -15,6 +15,10 @@
 <tr><td><a href="#rarity_common" title="Sets rarity of the joker to common.&#10;If no buy price was set, sets it randomly in range [3-5]."><code>:rarity_common()</code></a></td> <td>Sets rarity of the joker to <strong>common</strong>.</td></tr>
 <tr><td><a href="#rarity_uncommon" title="Sets rarity of the joker to uncommon.&#10;If no buy price was set, sets it randomly in range [5-7]."><code>:rarity_uncommon()</code></a></td> <td>Sets rarity of the joker to <strong>uncommon</strong>.</td></tr>
 <tr><td><a href="#rarity_rare" title="Sets rarity of the joker to rare.&#10;If no buy price was set, sets it randomly in range [8-10]."><code>:rarity_rare()</code></a></td> <td>Sets rarity of the joker to <strong>rare</strong>.</td></tr>
+</tbody>
+
+<thead><tr><th colspan="2"><h3>Functionality</h3></th></tr></thead>
+<tbody>
 <tr><td><a href="#variablesvars-V" title=""><code>:variables(vars: V)</code></a></td> <td></td></tr>
 <tr><td><a href="#calculatecalculate-function" title=""><code>:calculate(calculate: function)</code></a></td> <td></td></tr>
 </tbody>
@@ -27,12 +31,13 @@
 
 # Localization
 
-### `:description()`
+### `:description(description: unknown)`
 *\<description not given>*
+- `description: unknown`
 <br><br>
 
 ### `:credit_original_art(artist: string)`
-Adds a note crediting the original artist of the joker's sprite.
+Adds a note crediting the artist of the joker's original sprite.
 
 [Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Evolutions/jokers/j_chart.lua)
 - `artist: string` - Name of the artist to credit
@@ -58,6 +63,8 @@ If no buy price was set, sets it randomly in range [8-10].
 
 [Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/electrician.lua)
 <br><br>
+
+# Functionality
 
 ### `:variables(vars: V)`
 *\<description not given>*
