@@ -19,7 +19,7 @@
 <tbody>
 <tr><td><a href="#debug_force_in_shop" title="Forces the card to always appear in the shop for the price of 0.&#10;For debugging purposes only."><code>:debug_force_in_shop()</code></a></td> <td>Forces the card to always appear in the shop for the price of 0.</td></tr>
 <tbody>
-<table>
+</table>
 
 # Localization
 
