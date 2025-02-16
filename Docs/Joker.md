@@ -1,10 +1,14 @@
+<!-- -->
+<!-- Generated automatically based on lua files, DO NOT EDIT MANUALLY -->
+<!-- -->
+
 # Table of contents
 <table role="table">
 <thead><tr><th colspan="2"><h3>Localization</h3></th></tr></thead>
 <tbody>
 <tr><td><a href="#description" title=""><code>:description()</code></a></td> <td></td></tr>
 <tr><td><a href="#credit_original_artartist-string" title="Adds a note crediting the original artist of the joker's sprite."><code>:credit_original_art(artist: string)</code></a></td> <td>Adds a note crediting the original artist of the joker's sprite.</td></tr>
-<tbody>
+</tbody>
 
 <thead><tr><th colspan="2"><h3>Rarities</h3></th></tr></thead>
 <tbody>
@@ -13,12 +17,12 @@
 <tr><td><a href="#rarity_rare" title="Sets rarity of the joker to rare.&#10;If no buy price was set, sets it randomly in range [8-10]."><code>:rarity_rare()</code></a></td> <td>Sets rarity of the joker to <strong>rare</strong>.</td></tr>
 <tr><td><a href="#variablesvars-V" title=""><code>:variables(vars: V)</code></a></td> <td></td></tr>
 <tr><td><a href="#calculatecalculate-function" title=""><code>:calculate(calculate: function)</code></a></td> <td></td></tr>
-<tbody>
+</tbody>
 
 <thead><tr><th colspan="2"><h3>Debug functions</h3></th></tr></thead>
 <tbody>
 <tr><td><a href="#debug_force_in_shop" title="Forces the card to always appear in the shop for the price of 0.&#10;For debugging purposes only."><code>:debug_force_in_shop()</code></a></td> <td>Forces the card to always appear in the shop for the price of 0.</td></tr>
-<tbody>
+</tbody>
 </table>
 
 # Localization
