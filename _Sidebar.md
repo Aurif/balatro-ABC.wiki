@@ -5,6 +5,6 @@
     <summary><h3>&nbsp;&nbsp;&nbsp;VARS</h3></summary>
     <h3>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Aurif/balatro-ABC/wiki/VARS.Enhancement">Enhancement</a></h3>
     <h3>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Aurif/balatro-ABC/wiki/VARS.Suit">Suit</a></h3>
-    <h3>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Aurif/balatro-ABC/wiki/VARS.Probability">Probability</a></h3>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Aurif/balatro-ABC/wiki/VARS.Probability">Probability</a>
   </details>
 </details>
