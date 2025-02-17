@@ -3,12 +3,12 @@
   <summary>Documentation</summary>
   <p> </p>
   <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Aurif/balatro-ABC/wiki/Joker">Joker</a></p>
-  <details>
+  <details open>
     <summary>&nbsp;&nbsp;&nbsp;VARS</summary>
     <p> </p>
     <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Aurif/balatro-ABC/wiki/VARS.Enhancement">Enhancement</a></p>
-    <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Aurif/balatro-ABC/wiki/VARS.Suit">Suit</a></p>
     <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Aurif/balatro-ABC/wiki/VARS.Probability">Probability</a></p>
+    <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Aurif/balatro-ABC/wiki/VARS.Suit">Suit</a></p>
   </details>
 </details>
 </h3>
