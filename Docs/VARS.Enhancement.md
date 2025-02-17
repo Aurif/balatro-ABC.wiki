@@ -8,7 +8,7 @@
 <tbody>
 <tr><td><a href="#ABCVARSEnhancementvalue" title="A variable class representing card enchancement."><code>ABC.VARS.Enhancement(value)</code></a></td> <td>A variable class representing card enchancement.</td></tr>
 <tr><td><a href="#card_setcard" title="Sets enhancement of provided card to self."><code>:card_set(card)</code></a></td> <td>Sets enhancement of provided card to self.</td></tr>
-<tr><td><a href="#card_is_exactlycard" title="Checks if card's enhancement matches self (without including joker effects)."><code>:card_is_exactly(card)</code></a></td> <td>Checks if card's enhancement matches self (without including joker effects).</td></tr>
+<tr><td><a href="#card_is_exactlycard--matches" title="Checks if card's enhancement matches self (without including joker effects)."><code>:card_is_exactly(card) : matches</code></a></td> <td>Checks if card's enhancement matches self (without including joker effects).</td></tr>
 </tbody>
 </table>
 
@@ -26,9 +26,10 @@ Sets enhancement of provided card to self.
 [Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/electrician.lua)
 <br><br>
 
-### `:card_is_exactly(card)`
+### `:card_is_exactly(card) : matches`
 Checks if card's enhancement matches self (without including joker effects).
 - `card: Card` - Card to check.
+- returns `matches: boolean` - True if card has this enhancement, false otherwise.
 
 [Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/electrician.lua)
 <br><br>
