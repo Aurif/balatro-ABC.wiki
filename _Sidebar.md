@@ -1,3 +1,7 @@
+<!-- -->
+<!-- Generated automatically based on lua files, DO NOT EDIT MANUALLY -->
+<!-- -->
+
 <h3>
 <details open>
   <summary>Documentation</summary>
