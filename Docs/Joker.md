@@ -29,6 +29,11 @@
 <tbody>
 <tr><td><a href="#debug_force_in_shop" title="Forces the card to always appear in the shop for the price of 0.&#10;For debugging purposes only."><code>:debug_force_in_shop()</code></a></td> <td>Forces the card to always appear in the shop for the price of 0.</td></tr>
 </tbody>
+
+<thead><tr><th colspan="2"><h3>Last resort functions</h3></th></tr></thead>
+<tbody>
+<tr><td><a href="#raw_setkey-value" title="Directly sets value of given property.&#10;Should only be used if given functionality is missing in ABC. When using, please report a feature request for the missing functionality."><code>:raw_set(key, value)</code></a></td> <td>Directly sets value of given property.</td></tr>
+</tbody>
 </table>
 
 # Base
@@ -82,6 +87,8 @@ If no buy price was set, sets it randomly in range [3-5].
 ### `:rarity_uncommon()`
 Sets rarity of the joker to **uncommon**.\
 If no buy price was set, sets it randomly in range [5-7].
+
+[Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/many_jokers.lua)
 <br><br>
 
 ### `:rarity_rare()`
@@ -105,5 +112,14 @@ Adds a note crediting the artist of the joker's original sprite.
 ### `:debug_force_in_shop()`
 Forces the card to always appear in the shop for the price of 0.\
 For debugging purposes only.
+<br><br>
+
+# Last resort functions
+
+### `:raw_set(key, value)`
+Directly sets value of given property.\
+Should only be used if given functionality is missing in ABC. When using, please [report a feature request for the missing functionality](https://github.com/Aurif/balatro-ABC/issues).
+- `key: string` - Key of the property to set.
+- `value: any` - Value to set the property to.
 <br><br>
 
