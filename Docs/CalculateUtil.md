@@ -4,6 +4,11 @@
 
 # Table of contents
 <table role="table">
+<thead><tr><th colspan="2"><h3>Base</h3></th></tr></thead>
+<tbody>
+<tr><td><a href="#vars" title="Allows access to joker's variables.&#10;This is a table-like property, variables can be read with ABCU.vars.suit and set with ABCU.vars.suit = ...."><code>.vars</code></a></td> <td>Allows access to joker's variables.</td></tr>
+</tbody>
+
 <thead><tr><th colspan="2"><h3>Events</h3></th></tr></thead>
 <tbody>
 <tr><td><a href="#on_round_startcallback" title="Triggers at the beggining of a round."><code>:on_round_start(callback)</code></a></td> <td>Triggers at the beggining of a round.</td></tr>
@@ -11,6 +16,13 @@
 <tr><td><a href="#on_dollar_bonuscallback" title="Triggers during dollar bonus calculation after a blind is defeated.&#10;Return value determines dollar bonus from this joker."><code>:on_dollar_bonus(callback)</code></a></td> <td>Triggers during dollar bonus calculation after a blind is defeated.</td></tr>
 </tbody>
 </table>
+
+# Base
+
+### `.vars`
+Allows access to joker's variables.
+This is a table-like property, variables can be read with `ABCU.vars.suit` and set with `ABCU.vars.suit = ...`.
+<br><br>
 
 # Events
 
