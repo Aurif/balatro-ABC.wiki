@@ -1,0 +1,39 @@
+<!-- -->
+<!-- Generated automatically based on lua files, DO NOT EDIT MANUALLY -->
+<!-- -->
+
+# Table of contents
+<table role="table">
+<thead><tr><th colspan="2"><h3>Events</h3></th></tr></thead>
+<tbody>
+<tr><td><a href="#on_round_startcallback" title="Triggers at the beggining of a round."><code>:on_round_start(callback)</code></a></td> <td>Triggers at the beggining of a round.</td></tr>
+<tr><td><a href="#on_card_post_scoredcallback" title="Triggers for each scored card after hand has been scored.&#10;This is where card modifications should be done."><code>:on_card_post_scored(callback)</code></a></td> <td>Triggers for each scored card after hand has been scored.</td></tr>
+<tr><td><a href="#on_dollar_bonuscallback" title="Triggers during dollar bonus calculation after a blind is defeated.&#10;Return value determines dollar bonus from this joker."><code>:on_dollar_bonus(callback)</code></a></td> <td>Triggers during dollar bonus calculation after a blind is defeated.</td></tr>
+</tbody>
+</table>
+
+# Events
+
+### `:on_round_start(callback)`
+Triggers at the beggining of a round.
+- `callback: fun(): nil` - Callback to execute
+
+[Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/checkered_joker.lua)
+<br><br>
+
+### `:on_card_post_scored(callback)`
+Triggers for each scored card after hand has been scored.\
+This is where card modifications should be done.
+- `callback: fun(scored_card: Card): nil` - Callback to execute for each card
+
+[Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/checkered_joker.lua)
+<br><br>
+
+### `:on_dollar_bonus(callback)`
+Triggers during dollar bonus calculation after a blind is defeated.\
+Return value determines dollar bonus from this joker.
+- `callback: fun(): integer` - Callback to execute
+
+[Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/many_jokers.lua)
+<br><br>
+

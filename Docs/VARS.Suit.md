@@ -22,7 +22,7 @@ A variable class representing card suit.
 
 ### `:random(seed) : suit`
 Returns a random suit from those present in the pool.
-- `seed: string` - Seed to use for rng.
+- `seed: number` - Seed to use for rng.
 - returns `suit: ABC.VARS.Suit` - Randomly picked suit.
 
 [Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/checkered_joker.lua)
