@@ -63,7 +63,7 @@ Sets joker's in-game description.
 ### `:calculate(calculate)`
 Defines the calculate function responsible for effects of the joker.\
 See [Steamodded API](https://github.com/Steamodded/smods/wiki/calculate_functions) for more details on calculate functions.
-- `calculate: fun(self, card, context, ABCU: ABC.CalculateUtilJoker): any` - The calculate function. First three parameters (`self`, `card`, `context`) correspond to the definitions from [Steamodded API](https://github.com/Steamodded/smods/wiki/calculate_functions). The fourth parameter is the CalculateUtil class provided by ABC.
+- `calculate: fun(self, card, context, ABCU: ABC.CalculateUtil): any` - The calculate function. First three parameters (`self`, `card`, `context`) correspond to the definitions from [Steamodded API](https://github.com/Steamodded/smods/wiki/calculate_functions). The fourth parameter is the CalculateUtil class provided by ABC.
 
 [Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/electrician.lua)
 <br><br>

@@ -6,7 +6,7 @@
 <details open>
   <summary>Documentation</summary>
   <p> </p>
-  <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Aurif/balatro-ABC/wiki/_CalculateUtilJoker">_CalculateUtilJoker</a></p>
+  <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Aurif/balatro-ABC/wiki/CalculateUtil">CalculateUtil</a></p>
   <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Aurif/balatro-ABC/wiki/Joker">Joker</a></p>
   <details open>
     <summary>&nbsp;&nbsp;&nbsp;VARS</summary>
