@@ -20,7 +20,7 @@
 # Base
 
 ### `.vars`
-Allows access to joker's variables.
+Allows access to joker's variables.\
 This is a table-like property, variables can be read with `ABCU.vars.suit` and set with `ABCU.vars.suit = ...`.
 <br><br>
 
