@@ -12,7 +12,8 @@
 <thead><tr><th colspan="2"><h3>Events</h3></th></tr></thead>
 <tbody>
 <tr><td><a href="#on_round_startcallback" title="Triggers at the beggining of a round."><code>:on_round_start(callback)</code></a></td> <td>Triggers at the beggining of a round.</td></tr>
-<tr><td><a href="#on_blind_boss_defeatedcallback" title="Triggers after a boss blind is defeated."><code>:on_blind_boss_defeated(callback)</code></a></td> <td>Triggers after a boss blind is defeated.</td></tr>
+<tr><td><a href="#on_round_endcallback" title="Triggers at the end of a round."><code>:on_round_end(callback)</code></a></td> <td>Triggers at the end of a round.</td></tr>
+<tr><td><a href="#on_round_boss_defeatedcallback" title="Triggers after a boss blind is defeated."><code>:on_round_boss_defeated(callback)</code></a></td> <td>Triggers after a boss blind is defeated.</td></tr>
 <tr><td><a href="#on_card_post_scoredcallback" title="Triggers for each scored card after hand has been scored.&#10;This is where card modifications should be done."><code>:on_card_post_scored(callback)</code></a></td> <td>Triggers for each scored card after hand has been scored.</td></tr>
 <tr><td><a href="#on_dollar_bonuscallback" title="Triggers during dollar bonus calculation after a blind is defeated.&#10;Return value determines dollar bonus from this joker."><code>:on_dollar_bonus(callback)</code></a></td> <td>Triggers during dollar bonus calculation after a blind is defeated.</td></tr>
 </tbody>
@@ -34,7 +35,12 @@ Triggers at the beggining of a round.
 [Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/checkered_joker.lua)
 <br><br>
 
-### `:on_blind_boss_defeated(callback)`
+### `:on_round_end(callback)`
+Triggers at the end of a round.
+- `callback: fun(): nil` - Callback to execute
+<br><br>
+
+### `:on_round_boss_defeated(callback)`
 Triggers after a boss blind is defeated.
 - `callback: fun(): nil` - Callback to execute
 
