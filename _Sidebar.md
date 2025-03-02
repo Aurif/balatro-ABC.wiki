@@ -2,7 +2,7 @@
 <!-- Generated automatically based on lua files, DO NOT EDIT MANUALLY -->
 <!-- -->
 
-<h3>
+<h3><div>
 <p>&nbsp;&nbsp;&nbsp;<a href="https://github.com/Aurif/balatro-ABC/wiki/">Getting started</a></p>
 <details open>
   <summary>Documentation</summary>
@@ -20,4 +20,4 @@
     <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Aurif/balatro-ABC/wiki/VARS.Tag">Tag</a></p>
   </details>
 </details>
-</h3>
+</div></h3>
