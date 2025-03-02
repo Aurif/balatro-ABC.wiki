@@ -34,6 +34,7 @@
 <thead><tr><th colspan="2"><h3>Debug functions</h3></th></tr></thead>
 <tbody>
 <tr><td><a href="#debug_force_in_shop" title="Forces the card to always appear in the shop for the price of 0.&#10;For debugging purposes only."><code>:debug_force_in_shop()</code></a></td> <td>Forces the card to always appear in the shop for the price of 0.</td></tr>
+<tr><td><a href="#debug_reset_unlock" title="Resets the unlock and discovery state whenever profile is loaded.&#10;For debugging purposes only."><code>:debug_reset_unlock()</code></a></td> <td>Resets the unlock and discovery state whenever profile is loaded.</td></tr>
 </tbody>
 
 <thead><tr><th colspan="2"><h3>Last resort functions</h3></th></tr></thead>
@@ -135,6 +136,11 @@ Adds a note crediting the artist of the joker's original sprite.
 
 ### `:debug_force_in_shop()`
 Forces the card to always appear in the shop for the price of 0.\
+For debugging purposes only.
+<br><br>
+
+### `:debug_reset_unlock()`
+Resets the unlock and discovery state whenever profile is loaded.\
 For debugging purposes only.
 <br><br>
 
