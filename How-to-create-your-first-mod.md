@@ -23,7 +23,7 @@ Navigate to the `Mods` folder, and create a new folder for your mod. Let's call 
 	]
 }
 ```
-Remember that both `id` and `prefix` should be globally unique before publishing your mod.\
+Remember that both `id` and `prefix` should be globally unique before publishing your mod. You can learn more about the metadata file [over here](https://github.com/Steamodded/smods/wiki/Mod-Metadata).\
 You also probably want to further specify which version of ABC is needed for your mod. You can check the newest version [over here](https://github.com/Aurif/balatro-ABC/blob/main/ABC/ABC.json).
 
 And that's it! You made your first (empty) mod!\
