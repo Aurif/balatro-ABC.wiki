@@ -3,6 +3,7 @@
 <!-- -->
 
 <h3>
+<p>&nbsp;&nbsp;&nbsp;<a href="https://github.com/Aurif/balatro-ABC/wiki/">Getting started</a></p>
 <details open>
   <summary>Documentation</summary>
   <p> </p>
