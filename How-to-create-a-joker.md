@@ -17,7 +17,7 @@ SMODS.load_file("jokers/checkered_joker.lua")()
 ```
 
 ## 2. Creating joker base
-Let's create an empty joker, that will have the proper name, description and rarity.\n
+Let's create an empty joker, that will have the proper name, description and rarity.\
 To do that, fill `checkered_joker.lua` with the following code:
 ```lua
 ABC.Joker("Checkered Joker")
