@@ -5,6 +5,11 @@
 <h3><div>
 <p>&nbsp;&nbsp;&nbsp;<a href="https://github.com/Aurif/balatro-ABC/wiki/">Getting started</a></p>
 <details open>
+  <summary>How to</summary>
+  <p> </p>
+  <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Aurif/balatro-ABC/wiki/How-to-create-your-first-mod">Create your first mod</a></p>
+</details>
+<details open>
   <summary>Documentation</summary>
   <p> </p>
   <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Aurif/balatro-ABC/wiki/CalculateUtil">CalculateUtil</a></p>
