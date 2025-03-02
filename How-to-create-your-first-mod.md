@@ -1,3 +1,5 @@
+<!-- Order: 0 -->
+
 > [!IMPORTANT]
 > This section assumes you completed [Getting started](https://github.com/Aurif/balatro-ABC/wiki)
 

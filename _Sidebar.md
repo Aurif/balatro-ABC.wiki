@@ -8,6 +8,7 @@
   <summary>How to</summary>
   <p> </p>
   <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Aurif/balatro-ABC/wiki/How-to-create-your-first-mod">Create your first mod</a></p>
+  <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Aurif/balatro-ABC/wiki/How-to-create-a-joker">Create a joker</a></p>
 </details>
 <details open>
   <summary>Documentation</summary>
