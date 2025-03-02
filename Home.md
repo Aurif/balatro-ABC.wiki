@@ -9,4 +9,4 @@ Before you start working on your first mod using ABC, there is a few things that
 
 ## Next steps
 Now that you've done that, you are ready to start working on your mod!\
-You can [read the documentation](https://github.com/Aurif/balatro-ABC/wiki/Joker) or [browse through examples](https://github.com/Aurif/balatro-ABC/tree/main/Aris-Random-Stuff/jokers) to better acquaint yourself with the library.
+You can [follow the guides](https://github.com/Aurif/balatro-ABC/wiki/How-to-create-your-first-mod), [read the documentation](https://github.com/Aurif/balatro-ABC/wiki/Joker), or [browse through examples](https://github.com/Aurif/balatro-ABC/tree/main/Aris-Random-Stuff/jokers) to better acquaint yourself with the library.
