@@ -19,6 +19,7 @@
 
 <thead><tr><th colspan="2"><h3>Events - cards</h3></th></tr></thead>
 <tbody>
+<tr><td><a href="#on_card_scoredcallback" title="Triggers for each scored card during scoring.&#10;This is where card-based chips and mult bonuses can be done."><code>:on_card_scored(callback)</code></a></td> <td>Triggers for each scored card during scoring.</td></tr>
 <tr><td><a href="#on_card_post_scoredcallback" title="Triggers for each scored card after hand has been scored.&#10;This is where card modifications should be done."><code>:on_card_post_scored(callback)</code></a></td> <td>Triggers for each scored card after hand has been scored.</td></tr>
 </tbody>
 
@@ -26,6 +27,18 @@
 <tbody>
 <tr><td><a href="#on_shop_exitcallback" title="Triggers after player exits shop and enters blind selection."><code>:on_shop_exit(callback)</code></a></td> <td>Triggers after player exits shop and enters blind selection.</td></tr>
 <tr><td><a href="#on_blind_skippedcallback" title="Triggers when player skips a blind."><code>:on_blind_skipped(callback)</code></a></td> <td>Triggers when player skips a blind.</td></tr>
+</tbody>
+
+<thead><tr><th colspan="2"><h3>Conditionals</h3></th></tr></thead>
+<tbody>
+<tr><td><a href="#is_hand_first--is_first_hand" title="Checks if this is the first hand of round."><code>:is_hand_first() : is_first_hand</code></a></td> <td>Checks if this is the first hand of round.</td></tr>
+<tr><td><a href="#is_hand_final--is_final_hand" title="Checks if this is the final hand of round."><code>:is_hand_final() : is_final_hand</code></a></td> <td>Checks if this is the final hand of round.</td></tr>
+</tbody>
+
+<thead><tr><th colspan="2"><h3>Effects</h3></th></tr></thead>
+<tbody>
+<tr><td><a href="#do_chips_addchips" title="Scores a given amount of chips."><code>:do_chips_add(chips)</code></a></td> <td>Scores a given amount of chips.</td></tr>
+<tr><td><a href="#do_mult_addmult" title="Scores a given amount of mult."><code>:do_mult_add(mult)</code></a></td> <td>Scores a given amount of mult.</td></tr>
 </tbody>
 </table>
 
@@ -67,12 +80,20 @@ Return value determines dollar bonus from this joker.
 
 # Events - cards
 
+### `:on_card_scored(callback)`
+Triggers for each scored card during scoring.\
+This is where card-based chips and mult bonuses can be done.
+- `callback: fun(scored_card: Card): nil` - Callback to execute for each card
+
+[Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/checkered_joker.lua)
+<br><br>
+
 ### `:on_card_post_scored(callback)`
 Triggers for each scored card after hand has been scored.\
 This is where card modifications should be done.
 - `callback: fun(scored_card: Card): nil` - Callback to execute for each card
 
-[Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/checkered_joker.lua)
+[Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/yin.lua)
 <br><br>
 
 # Events - others
@@ -87,5 +108,37 @@ Triggers when player skips a blind.
 - `callback: fun(): nil` - Callback to execute
 
 [Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/anaglyph_joker.lua)
+<br><br>
+
+# Conditionals
+
+### `:is_hand_first() : is_first_hand`
+Checks if this is the first hand of round.
+- returns `is_first_hand: boolean` - True if this is the first hand of round.
+
+[Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/yin.lua)
+<br><br>
+
+### `:is_hand_final() : is_final_hand`
+Checks if this is the final hand of round.
+- returns `is_final_hand: boolean` - True if this is the final hand of round.
+
+[Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/yang.lua)
+<br><br>
+
+# Effects
+
+### `:do_chips_add(chips)`
+Scores a given amount of chips.
+- `chips: integer` - Amount of chips to score.
+
+[Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/yin.lua)
+<br><br>
+
+### `:do_mult_add(mult)`
+Scores a given amount of mult.
+- `mult: integer` - Amount of mult to score.
+
+[Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/yang.lua)
 <br><br>
 
