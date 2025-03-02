@@ -23,6 +23,7 @@
 <thead><tr><th colspan="2"><h3>Advanced</h3></th></tr></thead>
 <tbody>
 <tr><td><a href="#unlock_conditiondescription-check_for_unlock" title="Makes the joker needed to be unlocked and defines the unlock condition."><code>:unlock_condition(description, check_for_unlock)</code></a></td> <td>Makes the joker needed to be unlocked and defines the unlock condition.</td></tr>
+<tr><td><a href="#depends_ondependencies" title="Adds other mods as dependency for this joker.&#10;(Joker won't be created if those mods aren't present.)"><code>:depends_on(dependencies)</code></a></td> <td>Adds other mods as dependency for this joker.</td></tr>
 </tbody>
 
 <thead><tr><th colspan="2"><h3>Notes</h3></th></tr></thead>
@@ -111,6 +112,14 @@ Makes the joker needed to be unlocked and defines the unlock condition.
 - `check_for_unlock: fun(self, args): nil|boolean` - The check_for_unlock function. The second parameter (`args`) is the context of the check. If this function returns `true`, the card will become unlocked.
 
 [Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/checkered_joker.lua)
+<br><br>
+
+### `:depends_on(dependencies)`
+Adds other mods as dependency for this joker.\
+(Joker won't be created if those mods aren't present.)
+- `dependencies: string[]` - List of mod ids to set as dependencies.
+
+[Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/electrician.lua)
 <br><br>
 
 # Notes
