@@ -18,6 +18,7 @@
   <details open>
     <summary>&nbsp;&nbsp;&nbsp;VARS</summary>
     <p> </p>
+    <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Aurif/balatro-ABC/wiki/VARS.Challenge">Challenge</a></p>
     <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Aurif/balatro-ABC/wiki/VARS.Deck">Deck</a></p>
     <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Aurif/balatro-ABC/wiki/VARS.Enhancement">Enhancement</a></p>
     <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Aurif/balatro-ABC/wiki/VARS.Joker">Joker</a></p>

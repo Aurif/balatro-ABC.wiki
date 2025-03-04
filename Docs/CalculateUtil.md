@@ -19,8 +19,14 @@
 
 <thead><tr><th colspan="2"><h3>Events - cards</h3></th></tr></thead>
 <tbody>
+<tr><td><a href="#on_hand_scoredcallback" title="Triggers once during scoring.&#10;This is where joker-based chips and mult bonuses can be done."><code>:on_hand_scored(callback)</code></a></td> <td>Triggers once during scoring.</td></tr>
 <tr><td><a href="#on_card_scoredcallback" title="Triggers for each scored card during scoring.&#10;This is where card-based chips and mult bonuses can be done."><code>:on_card_scored(callback)</code></a></td> <td>Triggers for each scored card during scoring.</td></tr>
 <tr><td><a href="#on_card_post_scoredcallback" title="Triggers for each scored card after hand has been scored.&#10;This is where card modifications should be done."><code>:on_card_post_scored(callback)</code></a></td> <td>Triggers for each scored card after hand has been scored.</td></tr>
+</tbody>
+
+<thead><tr><th colspan="2"><h3>Events - joker</h3></th></tr></thead>
+<tbody>
+<tr><td><a href="#on_self_destroyedcallback" title="Triggers when this joker card is destroyed or sold."><code>:on_self_destroyed(callback)</code></a></td> <td>Triggers when this joker card is destroyed or sold.</td></tr>
 </tbody>
 
 <thead><tr><th colspan="2"><h3>Events - others</h3></th></tr></thead>
@@ -39,6 +45,14 @@
 <tbody>
 <tr><td><a href="#do_chips_addchips" title="Scores a given amount of chips."><code>:do_chips_add(chips)</code></a></td> <td>Scores a given amount of chips.</td></tr>
 <tr><td><a href="#do_mult_addmult" title="Scores a given amount of mult."><code>:do_mult_add(mult)</code></a></td> <td>Scores a given amount of mult.</td></tr>
+<tr><td><a href="#do_mult_multiplyx_mult" title="Applies a mult multiplier."><code>:do_mult_multiply(x_mult)</code></a></td> <td>Applies a mult multiplier.</td></tr>
+<tr><td><a href="#do_chips_multiplyx_chips" title="Applies a chip multiplier."><code>:do_chips_multiply(x_chips)</code></a></td> <td>Applies a chip multiplier.</td></tr>
+<tr><td><a href="#do_joker_destroyjoker-force-force--was_destroyed" title="Destroys a given joker."><code>:do_joker_destroy(joker, force, force?) : was_destroyed</code></a></td> <td>Destroys a given joker.</td></tr>
+</tbody>
+
+<thead><tr><th colspan="2"><h3>Getters</h3></th></tr></thead>
+<tbody>
+<tr><td><a href="#get_other_jokers--other_jokers" title="Returns other joker cards the player currently has."><code>:get_other_jokers() : other_jokers</code></a></td> <td>Returns other joker cards the player currently has.</td></tr>
 </tbody>
 </table>
 
@@ -80,6 +94,14 @@ Return value determines dollar bonus from this joker.
 
 # Events - cards
 
+### `:on_hand_scored(callback)`
+Triggers once during scoring.\
+This is where joker-based chips and mult bonuses can be done.
+- `callback: fun(scored_hand: Card[]): nil` - Callback to execute
+
+[Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/mutually_assured_destruction.lua)
+<br><br>
+
 ### `:on_card_scored(callback)`
 Triggers for each scored card during scoring.\
 This is where card-based chips and mult bonuses can be done.
@@ -94,6 +116,15 @@ This is where card modifications should be done.
 - `callback: fun(scored_card: Card): nil` - Callback to execute for each card
 
 [Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/yin.lua)
+<br><br>
+
+# Events - joker
+
+### `:on_self_destroyed(callback)`
+Triggers when this joker card is destroyed or sold.
+- `callback: fun(is_sold: boolean): nil` - Callback to execute
+
+[Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/mutually_assured_destruction.lua)
 <br><br>
 
 # Events - others
@@ -140,5 +171,36 @@ Scores a given amount of mult.
 - `mult: integer` - Amount of mult to score.
 
 [Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/yang.lua)
+<br><br>
+
+### `:do_mult_multiply(x_mult)`
+Applies a mult multiplier.
+- `x_mult: number` - Amount to multiply mult by.
+
+[Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/mutually_assured_destruction.lua)
+<br><br>
+
+### `:do_chips_multiply(x_chips)`
+Applies a chip multiplier.
+- `x_chips: number` - Amount to multiply chips by.
+<br><br>
+
+### `:do_joker_destroy(joker, force, force?) : was_destroyed`
+Destroys a given joker.
+- `joker: SMODS.Joker` - Joker to destroy.
+- `force: unknown`
+- `force?: boolean` - If true, will destroy the joker even if it's eternal.
+- returns `was_destroyed: boolean` - True if the joker was succesfully destroyed, false otherwise (for example, it was eternal or it was already being destroyed)
+
+[Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/mutually_assured_destruction.lua)
+<br><br>
+
+# Getters
+
+### `:get_other_jokers() : other_jokers`
+Returns other joker cards the player currently has.
+- returns `other_jokers: SMODS.Joker[]` - List of other jo,kers
+
+[Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/mutually_assured_destruction.lua)
 <br><br>
 
