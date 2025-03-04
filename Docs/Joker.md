@@ -22,7 +22,7 @@
 
 <thead><tr><th colspan="2"><h3>Advanced</h3></th></tr></thead>
 <tbody>
-<tr><td><a href="#unlock_conditiondescription-check_for_unlock" title="Makes the Joker require unlocking and defines the unlock condition."><code>:unlock_condition(description, check_for_unlock)</code></a></td> <td>Makes the Joker require unlocking and defines the unlock condition.</td></tr>
+<tr><td><a href="#unlock_conditiondescription-variables-check_for_unlock" title="Makes the Joker require unlocking and defines the unlock condition."><code>:unlock_condition(description, variables, check_for_unlock)</code></a></td> <td>Makes the Joker require unlocking and defines the unlock condition.</td></tr>
 <tr><td><a href="#depends_ondependencies" title="Adds other mods as dependency for this joker.&#10;(Joker won't be created if those mods aren't present.)"><code>:depends_on(dependencies)</code></a></td> <td>Adds other mods as dependency for this joker.</td></tr>
 </tbody>
 
@@ -107,10 +107,11 @@ If no buy price was set, sets it randomly in range [8-10].
 
 # Advanced
 
-### `:unlock_condition(description, check_for_unlock)`
+### `:unlock_condition(description, variables, check_for_unlock)`
 Makes the Joker require unlocking and defines the unlock condition.
 - `description: string[]` - In-game description of the unlock condition, with each list element being a new line. Has analogical structure to [joker description](https://github.com/Aurif/balatro-ABC/wiki/Joker#descriptiondescription).
-- `check_for_unlock: fun(self, args): nil|boolean` - The check_for_unlock function. The second parameter (`args`) is the context of the check. If this function returns `true`, the card will become unlocked.
+- `variables: {[string]: string|number|ABC.VAR}` - Variables to use for the unlock condition, mostly useful for localization. Has analogical structure to [joker variables](https://github.com/Aurif/balatro-ABC/wiki/Joker#variablesvariables).
+- `check_for_unlock: fun(self, args, variables: V): nil|boolean` - The check_for_unlock function. If this function returns `true`, the card will become unlocked. The second parameter (`args`) is the context of the check, the third (`variables`) is the dict of variables provided earlier.
 
 [Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/checkered_joker.lua)
 <br><br>
