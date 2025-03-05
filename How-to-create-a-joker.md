@@ -8,7 +8,7 @@ We will create a "Checkered Joker", which changes the suit of all scored cards t
 
 ## 1. Creating joker file
 
-First, we need a place where the joker's code will be stored. To follow good coding practices, for each joker that will be a separate file in the mod structure.
+First, we need a place where the joker's code will be stored. To follow good coding practices, each joker's code will be stored in a separate file within the mod structure.
 
 In `your_mod` folder, create new folder `jokers` and an empty file `checkered_joker.lua` inside of it.\
 In `main.lua` add the following line:
