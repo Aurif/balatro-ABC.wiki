@@ -183,6 +183,8 @@ Applies a mult multiplier.
 ### `:do_chips_multiply(x_chips)`
 Applies a chip multiplier.
 - `x_chips: number` - Amount to multiply chips by.
+
+[Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/high_contrast_joker.lua)
 <br><br>
 
 ### `:do_joker_destroy(joker, force, force?) : was_destroyed`
