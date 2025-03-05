@@ -3,7 +3,7 @@
 <!-- -->
 
 <h3><div>
-<p>&nbsp;&nbsp;&nbsp;<a href="https://github.com/Aurif/balatro-ABC/wiki/">Getting started</a></p>
+<p>&nbsp;&nbsp;&nbsp;<a href="https://github.com/Aurif/balatro-ABC/wiki/">&gt; Getting started &lt;</a></p>
 <details open>
   <summary>How to</summary>
   <p> </p>
