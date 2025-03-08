@@ -15,8 +15,6 @@
   <p> </p>
   <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Aurif/balatro-ABC/wiki/Joker">Joker</a></p>
   <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Aurif/balatro-ABC/wiki/CalculateUtil">CalculateUtil</a></p>
-  <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Aurif/balatro-ABC/wiki/CalculateUtilJoker">CalculateUtilJoker</a></p>
-  <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Aurif/balatro-ABC/wiki/CalculateUtilUnlock">CalculateUtilUnlock</a></p>
   <details open>
     <summary>&nbsp;&nbsp;&nbsp;VARS</summary>
     <p> </p>
