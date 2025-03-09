@@ -64,7 +64,7 @@
 
 <h1 align="middle">Base</h1>
 
-<table align="right"><td><img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="top"/><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></td></table>
+### `.vars`<span><table align="right"><td><img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="top"/><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></td></table></span>
 
 ### `.vars`
 Allows access to defined variables.\
@@ -73,7 +73,7 @@ This is a table-like property, variables can be read with `ABCU.vars.suit` and s
 
 <h1 align="middle">Events - round stages</h1>
 
-<table align="right"><td><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></td></table>
+### `:on_round_start(callback)`<span><table align="right"><td><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></td></table></span>
 
 ### `:on_round_start(callback)`
 Triggers at the beggining of a round.
@@ -82,14 +82,14 @@ Triggers at the beggining of a round.
 [Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/checkered_joker.lua)
 <br><br>
 
-<table align="right"><td><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></td></table>
+### `:on_round_end(callback)`<span><table align="right"><td><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></td></table></span>
 
 ### `:on_round_end(callback)`
 Triggers at the end of a round.
 - `callback: fun(): nil` - Callback to execute
 <br><br>
 
-<table align="right"><td><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></td></table>
+### `:on_round_boss_defeated(callback)`<span><table align="right"><td><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></td></table></span>
 
 ### `:on_round_boss_defeated(callback)`
 Triggers after a boss blind is defeated.
@@ -98,7 +98,7 @@ Triggers after a boss blind is defeated.
 [Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/voucher_joker.lua)
 <br><br>
 
-<table align="right"><td><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></td></table>
+### `:on_dollar_bonus(callback)`<span><table align="right"><td><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></td></table></span>
 
 ### `:on_dollar_bonus(callback)`
 Triggers during dollar bonus calculation after a blind is defeated.\
@@ -110,7 +110,7 @@ Return value determines dollar bonus from this joker.
 
 <h1 align="middle">Events - cards</h1>
 
-<table align="right"><td><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></td></table>
+### `:on_hand_scored(callback)`<span><table align="right"><td><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></td></table></span>
 
 ### `:on_hand_scored(callback)`
 Triggers once during scoring.\
@@ -120,7 +120,7 @@ This is where joker-based chips and mult bonuses can be done.
 [Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/mutually_assured_destruction.lua)
 <br><br>
 
-<table align="right"><td><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></td></table>
+### `:on_card_scored(callback)`<span><table align="right"><td><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></td></table></span>
 
 ### `:on_card_scored(callback)`
 Triggers for each scored card during scoring.\
@@ -130,7 +130,7 @@ This is where card-based chips and mult bonuses can be done.
 [Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/checkered_joker.lua)
 <br><br>
 
-<table align="right"><td><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></td></table>
+### `:on_card_post_scored(callback)`<span><table align="right"><td><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></td></table></span>
 
 ### `:on_card_post_scored(callback)`
 Triggers for each scored card after hand has been scored.\
@@ -140,7 +140,7 @@ This is where card modifications should be done.
 [Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/yin.lua)
 <br><br>
 
-<table align="right"><td><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></td></table>
+### `:on_card_should_retrigger(callback)`<span><table align="right"><td><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></td></table></span>
 
 ### `:on_card_should_retrigger(callback)`
 Triggers for each scored card to determine if it should be retriggered.\
@@ -152,7 +152,7 @@ Only retriggering should be done in this step.
 
 <h1 align="middle">Events - joker</h1>
 
-<table align="right"><td><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></td></table>
+### `:on_self_destroyed(callback)`<span><table align="right"><td><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></td></table></span>
 
 ### `:on_self_destroyed(callback)`
 Triggers when this joker card is destroyed or sold.
@@ -163,14 +163,14 @@ Triggers when this joker card is destroyed or sold.
 
 <h1 align="middle">Events - others</h1>
 
-<table align="right"><td><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></td></table>
+### `:on_shop_exit(callback)`<span><table align="right"><td><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></td></table></span>
 
 ### `:on_shop_exit(callback)`
 Triggers after player exits shop and enters blind selection.
 - `callback: fun(): nil` - Callback to execute
 <br><br>
 
-<table align="right"><td><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></td></table>
+### `:on_blind_skipped(callback)`<span><table align="right"><td><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></td></table></span>
 
 ### `:on_blind_skipped(callback)`
 Triggers when player skips a blind.
@@ -181,7 +181,7 @@ Triggers when player skips a blind.
 
 <h1 align="middle">Conditionals</h1>
 
-<table align="right"><td><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></td></table>
+### `:is_hand_first() : is_first_hand`<span><table align="right"><td><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></td></table></span>
 
 ### `:is_hand_first() : is_first_hand`
 Checks if this is the first hand of round.
@@ -190,7 +190,7 @@ Checks if this is the first hand of round.
 [Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/yin.lua)
 <br><br>
 
-<table align="right"><td><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></td></table>
+### `:is_hand_final() : is_final_hand`<span><table align="right"><td><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></td></table></span>
 
 ### `:is_hand_final() : is_final_hand`
 Checks if this is the final hand of round.
@@ -201,7 +201,7 @@ Checks if this is the final hand of round.
 
 <h1 align="middle">Effects</h1>
 
-<table align="right"><td><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></td></table>
+### `:do_chips_add(chips)`<span><table align="right"><td><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></td></table></span>
 
 ### `:do_chips_add(chips)`
 Scores a given amount of chips.
@@ -210,7 +210,7 @@ Scores a given amount of chips.
 [Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/yin.lua)
 <br><br>
 
-<table align="right"><td><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></td></table>
+### `:do_mult_add(mult)`<span><table align="right"><td><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></td></table></span>
 
 ### `:do_mult_add(mult)`
 Scores a given amount of mult.
@@ -219,7 +219,7 @@ Scores a given amount of mult.
 [Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/yang.lua)
 <br><br>
 
-<table align="right"><td><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></td></table>
+### `:do_mult_multiply(x_mult)`<span><table align="right"><td><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></td></table></span>
 
 ### `:do_mult_multiply(x_mult)`
 Applies a mult multiplier.
@@ -228,7 +228,7 @@ Applies a mult multiplier.
 [Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/mutually_assured_destruction.lua)
 <br><br>
 
-<table align="right"><td><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></td></table>
+### `:do_chips_multiply(x_chips)`<span><table align="right"><td><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></td></table></span>
 
 ### `:do_chips_multiply(x_chips)`
 Applies a chip multiplier.
@@ -237,7 +237,7 @@ Applies a chip multiplier.
 [Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/high_contrast_joker.lua)
 <br><br>
 
-<table align="right"><td><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></td></table>
+### `:do_joker_destroy(joker, force, force?) : was_destroyed`<span><table align="right"><td><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></td></table></span>
 
 ### `:do_joker_destroy(joker, force, force?) : was_destroyed`
 Destroys a given joker.
@@ -251,7 +251,7 @@ Destroys a given joker.
 
 <h1 align="middle">Getters</h1>
 
-<table align="right"><td><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></td></table>
+### `:get_other_jokers() : other_jokers`<span><table align="right"><td><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></td></table></span>
 
 ### `:get_other_jokers() : other_jokers`
 Returns other joker cards the player currently has.
@@ -260,7 +260,7 @@ Returns other joker cards the player currently has.
 [Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/mutually_assured_destruction.lua)
 <br><br>
 
-<table align="right"><td><img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="top"/><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></td></table>
+### `:get_count_in(target, condition, condition?) : count`<span><table align="right"><td><img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="top"/><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></td></table></span>
 
 ### `:get_count_in(target, condition, condition?) : count`
 Returns number of elements in table that match provided criteria.
@@ -270,7 +270,7 @@ Returns number of elements in table that match provided criteria.
 - returns `count: integer` - Number of elements that match the criteria.
 <br><br>
 
-<table align="right"><td><img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="top"/><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></td></table>
+### `:get_count_in_undrawn(condition, condition?) : count`<span><table align="right"><td><img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="top"/><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></td></table></span>
 
 ### `:get_count_in_undrawn(condition, condition?) : count`
 Returns number of cards in the undrawn deck that match provided criteria.
@@ -279,7 +279,7 @@ Returns number of cards in the undrawn deck that match provided criteria.
 - returns `count: integer` - Number of elements that match the criteria.
 <br><br>
 
-<table align="right"><td><img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="top"/><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></td></table>
+### `:get_count_in_hand(condition, condition?) : count`<span><table align="right"><td><img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="top"/><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></td></table></span>
 
 ### `:get_count_in_hand(condition, condition?) : count`
 Returns number of cards in player's hand that match provided criteria.
@@ -288,7 +288,7 @@ Returns number of cards in player's hand that match provided criteria.
 - returns `count: integer` - Number of elements that match the criteria.
 <br><br>
 
-<table align="right"><td><img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="top"/><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></td></table>
+### `:get_count_in_discard(condition, condition?) : count`<span><table align="right"><td><img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="top"/><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></td></table></span>
 
 ### `:get_count_in_discard(condition, condition?) : count`
 Returns number of cards from discarded cards that match provided criteria.
@@ -297,7 +297,7 @@ Returns number of cards from discarded cards that match provided criteria.
 - returns `count: integer` - Number of elements that match the criteria.
 <br><br>
 
-<table align="right"><td><img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="top"/><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></td></table>
+### `:get_count_in_deck(condition, condition?) : count`<span><table align="right"><td><img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="top"/><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></td></table></span>
 
 ### `:get_count_in_deck(condition, condition?) : count`
 Returns number of cards in the whole deck that match provided criteria.
