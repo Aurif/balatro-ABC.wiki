@@ -6,37 +6,29 @@
 <table role="table">
 <thead><tr><th colspan="2"><h3>Base</h3></th></tr></thead>
 <tbody>
-<tr><td><img src=".img/sticker__unlock.png" alt="U" title="In unlocks"/><img src=".img/sticker__joker.png" alt="J" title="In jokers"/>&nbsp;&nbsp;<a href="#vars" title="Allows access to defined variables.&#10;This is a table-like property, variables can be read with ABCU.vars.suit and set with ABCU.vars.suit = ...."><code>.vars</code></a></td> <td>Allows access to defined variables.</td></tr>
+<tr><td><img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="absmiddle"/><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/>&nbsp;&nbsp;<a href="#vars" title="Allows access to defined variables.&#10;This is a table-like property, variables can be read with ABCU.vars.suit and set with ABCU.vars.suit = ...."><code>.vars</code></a></td> <td>Allows access to defined variables.</td></tr>
 </tbody>
 
 <thead><tr><th colspan="2"><h3>Getters</h3></th></tr></thead>
 <tbody>
-<tr><td><img src=".img/sticker__unlock.png" alt="U" title="In unlocks"/><img src=".img/sticker__joker.png" alt="J" title="In jokers"/>&nbsp;&nbsp;<a href="#get_count_intarget-condition-condition--count" title="Returns number of elements in table that match provided criteria."><code>:get_count_in(target, condition, condition?) : count</code></a></td> <td>Returns number of elements in table that match provided criteria.</td></tr>
-<tr><td><img src=".img/sticker__unlock.png" alt="U" title="In unlocks"/><img src=".img/sticker__joker.png" alt="J" title="In jokers"/>&nbsp;&nbsp;<a href="#get_count_in_undrawncondition-condition--count" title="Returns number of cards in the undrawn deck that match provided criteria."><code>:get_count_in_undrawn(condition, condition?) : count</code></a></td> <td>Returns number of cards in the undrawn deck that match provided criteria.</td></tr>
-<tr><td><img src=".img/sticker__unlock.png" alt="U" title="In unlocks"/><img src=".img/sticker__joker.png" alt="J" title="In jokers"/>&nbsp;&nbsp;<a href="#get_count_in_handcondition-condition--count" title="Returns number of cards in player's hand that match provided criteria."><code>:get_count_in_hand(condition, condition?) : count</code></a></td> <td>Returns number of cards in player's hand that match provided criteria.</td></tr>
-<tr><td><img src=".img/sticker__unlock.png" alt="U" title="In unlocks"/><img src=".img/sticker__joker.png" alt="J" title="In jokers"/>&nbsp;&nbsp;<a href="#get_count_in_discardcondition-condition--count" title="Returns number of cards from discarded cards that match provided criteria."><code>:get_count_in_discard(condition, condition?) : count</code></a></td> <td>Returns number of cards from discarded cards that match provided criteria.</td></tr>
-<tr><td><img src=".img/sticker__unlock.png" alt="U" title="In unlocks"/><img src=".img/sticker__joker.png" alt="J" title="In jokers"/>&nbsp;&nbsp;<a href="#get_count_in_deckcondition-condition--count" title="Returns number of cards in the whole deck that match provided criteria."><code>:get_count_in_deck(condition, condition?) : count</code></a></td> <td>Returns number of cards in the whole deck that match provided criteria.</td></tr>
+<tr><td><img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="absmiddle"/><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/>&nbsp;&nbsp;<a href="#get_count_intarget-condition-condition--count" title="Returns number of elements in table that match provided criteria."><code>:get_count_in(target, condition, condition?) : count</code></a></td> <td>Returns number of elements in table that match provided criteria.</td></tr>
+<tr><td><img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="absmiddle"/><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/>&nbsp;&nbsp;<a href="#get_count_in_undrawncondition-condition--count" title="Returns number of cards in the undrawn deck that match provided criteria."><code>:get_count_in_undrawn(condition, condition?) : count</code></a></td> <td>Returns number of cards in the undrawn deck that match provided criteria.</td></tr>
+<tr><td><img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="absmiddle"/><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/>&nbsp;&nbsp;<a href="#get_count_in_handcondition-condition--count" title="Returns number of cards in player's hand that match provided criteria."><code>:get_count_in_hand(condition, condition?) : count</code></a></td> <td>Returns number of cards in player's hand that match provided criteria.</td></tr>
+<tr><td><img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="absmiddle"/><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/>&nbsp;&nbsp;<a href="#get_count_in_discardcondition-condition--count" title="Returns number of cards from discarded cards that match provided criteria."><code>:get_count_in_discard(condition, condition?) : count</code></a></td> <td>Returns number of cards from discarded cards that match provided criteria.</td></tr>
+<tr><td><img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="absmiddle"/><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/>&nbsp;&nbsp;<a href="#get_count_in_deckcondition-condition--count" title="Returns number of cards in the whole deck that match provided criteria."><code>:get_count_in_deck(condition, condition?) : count</code></a></td> <td>Returns number of cards in the whole deck that match provided criteria.</td></tr>
 </tbody>
 </table>
 
 # Base
 
-<tbody><tr>
-    <td align="left" width="100%">.vars</td>
-    <td align="right">JI</td>
-</tr></tbody>
-
+### <img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="absmiddle"/><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/>`.vars`
 Allows access to defined variables.\
 This is a table-like property, variables can be read with `ABCU.vars.suit` and set with `ABCU.vars.suit = ...`.
 <br><br>
 
 # Getters
 
-<tbody><tr>
-    <td align="left" width="100%">:get_count_in(target, condition, condition?) : count</td>
-    <td align="right">JI</td>
-</tr></tbody>
-
+### <img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="absmiddle"/><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/>`:get_count_in(target, condition, condition?) : count`
 Returns number of elements in table that match provided criteria.
 - `target: table` - Target table to count in.
 - `condition: unknown`
@@ -44,44 +36,28 @@ Returns number of elements in table that match provided criteria.
 - returns `count: integer` - Number of elements that match the criteria.
 <br><br>
 
-<tbody><tr>
-    <td align="left" width="100%">:get_count_in_undrawn(condition, condition?) : count</td>
-    <td align="right">JI</td>
-</tr></tbody>
-
+### <img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="absmiddle"/><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/>`:get_count_in_undrawn(condition, condition?) : count`
 Returns number of cards in the undrawn deck that match provided criteria.
 - `condition: unknown`
 - `condition?: fun(el: Card): boolean` - Condition to use during counting. If not provided, will return the number of cards.
 - returns `count: integer` - Number of elements that match the criteria.
 <br><br>
 
-<tbody><tr>
-    <td align="left" width="100%">:get_count_in_hand(condition, condition?) : count</td>
-    <td align="right">JI</td>
-</tr></tbody>
-
+### <img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="absmiddle"/><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/>`:get_count_in_hand(condition, condition?) : count`
 Returns number of cards in player's hand that match provided criteria.
 - `condition: unknown`
 - `condition?: fun(el: Card): boolean` - Condition to use during counting. If not provided, will return the number of cards.
 - returns `count: integer` - Number of elements that match the criteria.
 <br><br>
 
-<tbody><tr>
-    <td align="left" width="100%">:get_count_in_discard(condition, condition?) : count</td>
-    <td align="right">JI</td>
-</tr></tbody>
-
+### <img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="absmiddle"/><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/>`:get_count_in_discard(condition, condition?) : count`
 Returns number of cards from discarded cards that match provided criteria.
 - `condition: unknown`
 - `condition?: fun(el: Card): boolean` - Condition to use during counting. If not provided, will return the number of cards.
 - returns `count: integer` - Number of elements that match the criteria.
 <br><br>
 
-<tbody><tr>
-    <td align="left" width="100%">:get_count_in_deck(condition, condition?) : count</td>
-    <td align="right">JI</td>
-</tr></tbody>
-
+### <img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="absmiddle"/><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/>`:get_count_in_deck(condition, condition?) : count`
 Returns number of cards in the whole deck that match provided criteria.
 - `condition: unknown`
 - `condition?: fun(el: Card): boolean` - Condition to use during counting. If not provided, will return the number of cards.
