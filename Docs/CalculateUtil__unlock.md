@@ -21,20 +21,22 @@
 
 # Base
 
-<table><tbody><tr>
+<tbody><tr>
     <td align="left" width="100%">.vars</td>
     <td align="right">JI</td>
-</tr></tbody></table>
+</tr></tbody>
+
 Allows access to defined variables.\
 This is a table-like property, variables can be read with `ABCU.vars.suit` and set with `ABCU.vars.suit = ...`.
 <br><br>
 
 # Getters
 
-<table><tbody><tr>
+<tbody><tr>
     <td align="left" width="100%">:get_count_in(target, condition, condition?) : count</td>
     <td align="right">JI</td>
-</tr></tbody></table>
+</tr></tbody>
+
 Returns number of elements in table that match provided criteria.
 - `target: table` - Target table to count in.
 - `condition: unknown`
@@ -42,40 +44,44 @@ Returns number of elements in table that match provided criteria.
 - returns `count: integer` - Number of elements that match the criteria.
 <br><br>
 
-<table><tbody><tr>
+<tbody><tr>
     <td align="left" width="100%">:get_count_in_undrawn(condition, condition?) : count</td>
     <td align="right">JI</td>
-</tr></tbody></table>
+</tr></tbody>
+
 Returns number of cards in the undrawn deck that match provided criteria.
 - `condition: unknown`
 - `condition?: fun(el: Card): boolean` - Condition to use during counting. If not provided, will return the number of cards.
 - returns `count: integer` - Number of elements that match the criteria.
 <br><br>
 
-<table><tbody><tr>
+<tbody><tr>
     <td align="left" width="100%">:get_count_in_hand(condition, condition?) : count</td>
     <td align="right">JI</td>
-</tr></tbody></table>
+</tr></tbody>
+
 Returns number of cards in player's hand that match provided criteria.
 - `condition: unknown`
 - `condition?: fun(el: Card): boolean` - Condition to use during counting. If not provided, will return the number of cards.
 - returns `count: integer` - Number of elements that match the criteria.
 <br><br>
 
-<table><tbody><tr>
+<tbody><tr>
     <td align="left" width="100%">:get_count_in_discard(condition, condition?) : count</td>
     <td align="right">JI</td>
-</tr></tbody></table>
+</tr></tbody>
+
 Returns number of cards from discarded cards that match provided criteria.
 - `condition: unknown`
 - `condition?: fun(el: Card): boolean` - Condition to use during counting. If not provided, will return the number of cards.
 - returns `count: integer` - Number of elements that match the criteria.
 <br><br>
 
-<table><tbody><tr>
+<tbody><tr>
     <td align="left" width="100%">:get_count_in_deck(condition, condition?) : count</td>
     <td align="right">JI</td>
-</tr></tbody></table>
+</tr></tbody>
+
 Returns number of cards in the whole deck that match provided criteria.
 - `condition: unknown`
 - `condition?: fun(el: Card): boolean` - Condition to use during counting. If not provided, will return the number of cards.
