@@ -2,6 +2,8 @@
 <!-- Generated automatically based on lua files, DO NOT EDIT MANUALLY -->
 <!-- -->
 
+# Filter: <a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/></a><a href="./CalculateUtil-(filter꞉-unlock)"><img src=".img/sticker__unlock__bw.png" alt="U" title="In unlocks" align="absmiddle"/></a>
+
 # Table of contents
 <table role="table">
 <thead><tr><th colspan="3"><h3>Base</h3></th></tr></thead>
