@@ -11,7 +11,7 @@
 </tbody>
 </table>
 
-# Base
+<h1 align="middle">Base</h1>
 
 ### `ABC.VARS.Challenge(value)`
 A variable class representing statistics of a challenge. Mostly useful for unlock checks.

@@ -43,7 +43,7 @@
 </tbody>
 </table>
 
-# Base
+<h1 align="middle">Base</h1>
 
 ### `ABC.Joker(name)`
 Starts definition of a new joker.\
@@ -82,7 +82,7 @@ Must be used at the end of very joker definition.
 [Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/electrician.lua)
 <br><br>
 
-# Rarities
+<h1 align="middle">Rarities</h1>
 
 ### `:rarity_common()`
 Sets rarity of the joker to **common**.\
@@ -105,7 +105,7 @@ If no buy price was set, sets it randomly in range [8-10].
 [Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/electrician.lua)
 <br><br>
 
-# Advanced
+<h1 align="middle">Advanced</h1>
 
 ### `:unlock_condition(description, variables, check_for_unlock)`
 Makes the Joker require unlocking and defines the unlock condition.
@@ -124,7 +124,7 @@ Adds other mods as dependency for this joker.\
 [Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/electrician.lua)
 <br><br>
 
-# Notes
+<h1 align="middle">Notes</h1>
 
 ### `:credit_original_art(artist)`
 Adds a note crediting the artist of the joker's original sprite.
@@ -133,7 +133,7 @@ Adds a note crediting the artist of the joker's original sprite.
 [Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Evolutions/jokers/j_chart.lua)
 <br><br>
 
-# Debug functions
+<h1 align="middle">Debug functions</h1>
 
 ### `:debug_force_in_shop()`
 Forces the card to always appear in the shop for the price of 0.\
@@ -145,7 +145,7 @@ Resets the unlock and discovery state whenever profile is loaded.\
 For debugging purposes only.
 <br><br>
 
-# Last resort functions
+<h1 align="middle">Last resort functions</h1>
 
 ### `:raw_set(key, value)`
 Directly sets value of given property.\

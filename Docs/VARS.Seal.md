@@ -11,7 +11,7 @@
 </tbody>
 </table>
 
-# Base
+<h1 align="middle">Base</h1>
 
 ### `ABC.VARS.Seal(value)`
 A variable class representing a seal.

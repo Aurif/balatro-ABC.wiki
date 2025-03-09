@@ -11,7 +11,7 @@
 </tbody>
 </table>
 
-# Base
+<h1 align="middle">Base</h1>
 
 ### `ABC.VARS.Probability(value)`
 A variable class representing a chance of an event occuring.

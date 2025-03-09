@@ -13,7 +13,7 @@
 </tbody>
 </table>
 
-# Base
+<h1 align="middle">Base</h1>
 
 ### `ABC.VARS.Suit(value)`
 A variable class representing card suit.

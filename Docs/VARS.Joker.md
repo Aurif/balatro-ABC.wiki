@@ -11,7 +11,7 @@
 </tbody>
 </table>
 
-# Base
+<h1 align="middle">Base</h1>
 
 ### `ABC.VARS.Joker(value)`
 A variable class representing statistics of a joker. Mostly useful for unlock checks.\

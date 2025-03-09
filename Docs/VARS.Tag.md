@@ -12,7 +12,7 @@
 </tbody>
 </table>
 
-# Base
+<h1 align="middle">Base</h1>
 
 ### `ABC.VARS.Tag(value)`
 A variable class representing a tag.
