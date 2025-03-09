@@ -2,7 +2,7 @@
 <!-- Generated automatically based on lua files, DO NOT EDIT MANUALLY -->
 <!-- -->
 
-# Filter:&nbsp;&nbsp;<a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker__bw.png" alt="J" title="In jokers" align="bottom"/></a>&nbsp;&nbsp;<a href="./CalculateUtil-(filter꞉-unlock)"><img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="bottom"/></a>&nbsp;&nbsp;<a href="./CalculateUtil"><img src=".img/sticker__all.png" alt="A" title="In alls" align="bottom"/></a>
+# Filter:&nbsp;&nbsp;<a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker__bw.png" alt="J" title="In jokers" align="bottom"/></a>&nbsp;&nbsp;<a href="./CalculateUtil-(filter꞉-unlock)"><img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="bottom"/></a>&nbsp;&nbsp;<a href="./CalculateUtil"><img src=".img/sticker__all.png" alt="A" title="Clear filter" align="bottom"/></a>
 
 # Table of contents
 <table role="table">
