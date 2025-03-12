@@ -21,10 +21,15 @@
 
 <thead><tr><th colspan="3"><h3>Events - cards</h3></th></tr></thead>
 <tbody>
+<tr><td align="middle" width="44px"><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/></a></td><td><a href="#on_hand_playedcallback" title="Triggers when a hand is played."><code>:on_hand_played(callback)</code></a></td> <td>Triggers when a hand is played.</td></tr>
 <tr><td align="middle" width="44px"><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/></a></td><td><a href="#on_hand_scoredcallback" title="Triggers once during scoring.&#10;This is where joker-based chips and mult bonuses can be done."><code>:on_hand_scored(callback)</code></a></td> <td>Triggers once during scoring.</td></tr>
 <tr><td align="middle" width="44px"><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/></a></td><td><a href="#on_card_scoredcallback" title="Triggers for each scored card during scoring.&#10;This is where card-based chips and mult bonuses can be done."><code>:on_card_scored(callback)</code></a></td> <td>Triggers for each scored card during scoring.</td></tr>
 <tr><td align="middle" width="44px"><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/></a></td><td><a href="#on_card_post_scoredcallback" title="Triggers for each scored card after hand has been scored.&#10;This is where card modifications should be done."><code>:on_card_post_scored(callback)</code></a></td> <td>Triggers for each scored card after hand has been scored.</td></tr>
 <tr><td align="middle" width="44px"><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/></a></td><td><a href="#on_card_should_retriggercallback" title="Triggers for each scored card to determine if it should be retriggered.&#10;Only retriggering should be done in this step."><code>:on_card_should_retrigger(callback)</code></a></td> <td>Triggers for each scored card to determine if it should be retriggered.</td></tr>
+<tr><td align="middle" width="44px"><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/></a></td><td><a href="#on_hand_discardedcallback" title="Triggers when a hand is discarded."><code>:on_hand_discarded(callback)</code></a></td> <td>Triggers when a hand is discarded.</td></tr>
+<tr><td align="middle" width="44px"><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/></a></td><td><a href="#on_card_discardedcallback" title="Triggers for each discarded card."><code>:on_card_discarded(callback)</code></a></td> <td>Triggers for each discarded card.</td></tr>
+<tr><td align="middle" width="44px"><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/></a></td><td><a href="#on_hand_drawncallback" title="Triggers once per each draw."><code>:on_hand_drawn(callback)</code></a></td> <td>Triggers once per each draw.</td></tr>
+<tr><td align="middle" width="44px"><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/></a></td><td><a href="#on_card_drawncallback" title="Triggers for each drawn card."><code>:on_card_drawn(callback)</code></a></td> <td>Triggers for each drawn card.</td></tr>
 </tbody>
 
 <thead><tr><th colspan="3"><h3>Events - joker</h3></th></tr></thead>
@@ -51,6 +56,8 @@
 <tr><td align="middle" width="44px"><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/></a></td><td><a href="#do_mult_multiplyx_mult" title="Applies a mult multiplier."><code>:do_mult_multiply(x_mult)</code></a></td> <td>Applies a mult multiplier.</td></tr>
 <tr><td align="middle" width="44px"><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/></a></td><td><a href="#do_chips_multiplyx_chips" title="Applies a chip multiplier."><code>:do_chips_multiply(x_chips)</code></a></td> <td>Applies a chip multiplier.</td></tr>
 <tr><td align="middle" width="44px"><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/></a></td><td><a href="#do_joker_destroyjoker-force-force--was_destroyed" title="Destroys a given joker."><code>:do_joker_destroy(joker, force, force?) : was_destroyed</code></a></td> <td>Destroys a given joker.</td></tr>
+<tr><td align="middle" width="44px"><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/></a></td><td><a href="#do_probability_addprob" title="Adds a given value to all probabilities."><code>:do_probability_add(prob)</code></a></td> <td>Adds a given value to all probabilities.</td></tr>
+<tr><td align="middle" width="44px"><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/></a></td><td><a href="#do_probability_multiplyx_prob" title="Multiplies all probabilities by a given value."><code>:do_probability_multiply(x_prob)</code></a></td> <td>Multiplies all probabilities by a given value.</td></tr>
 </tbody>
 
 <thead><tr><th colspan="3"><h3>Getters</h3></th></tr></thead>
@@ -107,6 +114,14 @@ Return value determines dollar bonus from this joker.
 
 <h1 align="middle">Events - cards</h1>
 
+### `:on_hand_played(callback)`<span><table align="right"><td><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></a></td></table></span>
+
+Triggers when a hand is played.
+- `callback: fun(played_hand: Card[]): nil` - Callback to execute
+
+[Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/the_house.lua)
+<br><br>
+
 ### `:on_hand_scored(callback)`<span><table align="right"><td><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></a></td></table></span>
 
 Triggers once during scoring.\
@@ -141,6 +156,36 @@ Only retriggering should be done in this step.
 - `callback: fun(card: Card): integer` - Callback to execute for each card, the returned value determines the number of additional triggers
 
 [Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/evil_red_seal.lua)
+<br><br>
+
+### `:on_hand_discarded(callback)`<span><table align="right"><td><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></a></td></table></span>
+
+Triggers when a hand is discarded.
+- `callback: fun(discarded_hand: Card[]): nil` - Callback to execute
+
+[Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/the_house.lua)
+<br><br>
+
+### `:on_card_discarded(callback)`<span><table align="right"><td><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></a></td></table></span>
+
+Triggers for each discarded card.
+- `callback: fun(discarded_card: Card): nil` - Callback to execute
+
+[Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/the_house_alternative.lua)
+<br><br>
+
+### `:on_hand_drawn(callback)`<span><table align="right"><td><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></a></td></table></span>
+
+Triggers once per each draw.
+- `callback: fun(drawn_hand: Card[]): nil` - Callback to execute
+<br><br>
+
+### `:on_card_drawn(callback)`<span><table align="right"><td><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></a></td></table></span>
+
+Triggers for each drawn card.
+- `callback: fun(drawn_card: Card): nil` - Callback to execute
+
+[Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/the_house_alternative.lua)
 <br><br>
 
 <h1 align="middle">Events - joker</h1>
@@ -230,6 +275,22 @@ Destroys a given joker.
 - returns `was_destroyed: boolean` - True if the joker was succesfully destroyed, false otherwise (for example, it was eternal or it was already being destroyed)
 
 [Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/mutually_assured_destruction.lua)
+<br><br>
+
+### `:do_probability_add(prob)`<span><table align="right"><td><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></a></td></table></span>
+
+Adds a given value to all probabilities.
+- `prob: number` - Value to add to the probabilities.
+
+[Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/the_house_alternative.lua)
+<br><br>
+
+### `:do_probability_multiply(x_prob)`<span><table align="right"><td><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></a></td></table></span>
+
+Multiplies all probabilities by a given value.
+- `x_prob: number` - Value to multiply the probabilities by.
+
+[Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/the_house.lua)
 <br><br>
 
 <h1 align="middle">Getters</h1>

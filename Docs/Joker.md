@@ -23,6 +23,7 @@
 <thead><tr><th colspan="2"><h3>Advanced</h3></th></tr></thead>
 <tbody>
 <tr><td><a href="#unlock_conditiondescription-variables-check_for_unlock" title="Makes the Joker require unlocking and defines the unlock condition."><code>:unlock_condition(description, variables, check_for_unlock)</code></a></td> <td>Makes the Joker require unlocking and defines the unlock condition.</td></tr>
+<tr><td><a href="#keynew_key" title="Overwrites joker key with a custom one.&#10;(Useful for avoiding conflicting keys.)"><code>:key(new_key)</code></a></td> <td>Overwrites joker key with a custom one.</td></tr>
 <tr><td><a href="#depends_ondependencies" title="Adds other mods as dependency for this joker.&#10;(Joker won't be created if those mods aren't present.)"><code>:depends_on(dependencies)</code></a></td> <td>Adds other mods as dependency for this joker.</td></tr>
 </tbody>
 
@@ -114,6 +115,14 @@ Makes the Joker require unlocking and defines the unlock condition.
 - `check_for_unlock: fun(self, args, ABCU: ABC.CalculateUtilUnlock): nil|boolean` - The check_for_unlock function. If this function returns `true`, the card will become unlocked. The second parameter (`args`) is the context of the check, the third (`ABCU`) is the calculate util with variables provided earlier.
 
 [Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/checkered_joker.lua)
+<br><br>
+
+### `:key(new_key)`
+Overwrites joker key with a custom one.\
+(Useful for avoiding conflicting keys.)
+- `new_key: string` - Key to use for the joker.
+
+[Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/the_house_alternative.lua)
 <br><br>
 
 ### `:depends_on(dependencies)`
