@@ -18,6 +18,14 @@
 <tr><td><a href="#rarity_common" title="Sets rarity of the joker to common.&#10;If no buy price was set, sets it randomly in range [3-5]."><code>:rarity_common()</code></a></td> <td>Sets rarity of the joker to <strong>common</strong>.</td></tr>
 <tr><td><a href="#rarity_uncommon" title="Sets rarity of the joker to uncommon.&#10;If no buy price was set, sets it randomly in range [5-7]."><code>:rarity_uncommon()</code></a></td> <td>Sets rarity of the joker to <strong>uncommon</strong>.</td></tr>
 <tr><td><a href="#rarity_rare" title="Sets rarity of the joker to rare.&#10;If no buy price was set, sets it randomly in range [8-10]."><code>:rarity_rare()</code></a></td> <td>Sets rarity of the joker to <strong>rare</strong>.</td></tr>
+<tr><td><a href="#rarity_legendary" title="Sets rarity of the joker to legendary.&#10;Legendary jokers require a two-part sprite.&#10;Automatically sets the default buy price and unlock condition."><code>:rarity_legendary()</code></a></td> <td>Sets rarity of the joker to <strong>legendary</strong>.</td></tr>
+</tbody>
+
+<thead><tr><th colspan="2"><h3>Compatibility flags</h3></th></tr></thead>
+<tbody>
+<tr><td><a href="#incompat_blueprint" title="Marks this joker as incompatible with blueprint-like jokers.&#10;Will affect the behaviour of CalculateUtil triggers."><code>:incompat_blueprint()</code></a></td> <td>Marks this joker as incompatible with blueprint-like jokers.</td></tr>
+<tr><td><a href="#incompat_eternal" title="Prevents this joker from getting the eternal sticker."><code>:incompat_eternal()</code></a></td> <td>Prevents this joker from getting the eternal sticker.</td></tr>
+<tr><td><a href="#incompat_perishable" title="Prevents this joker from getting the perishable sticker."><code>:incompat_perishable()</code></a></td> <td>Prevents this joker from getting the perishable sticker.</td></tr>
 </tbody>
 
 <thead><tr><th colspan="2"><h3>Advanced</h3></th></tr></thead>
@@ -106,13 +114,38 @@ If no buy price was set, sets it randomly in range [8-10].
 [Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/electrician.lua)
 <br><br>
 
+### `:rarity_legendary()`
+Sets rarity of the joker to **legendary**.\
+Legendary jokers require a two-part sprite.\
+Automatically sets the default buy price and unlock condition.
+
+[Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/rainbow_joker.lua)
+<br><br>
+
+<h1 align="middle">Compatibility flags</h1>
+
+### `:incompat_blueprint()`
+Marks this joker as incompatible with blueprint-like jokers.\
+Will affect the behaviour of [CalculateUtil](https://github.com/Aurif/balatro-ABC/wiki/CalculateUtil) triggers.
+
+[Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/checkered_joker.lua)
+<br><br>
+
+### `:incompat_eternal()`
+Prevents this joker from getting the eternal sticker.
+<br><br>
+
+### `:incompat_perishable()`
+Prevents this joker from getting the perishable sticker.
+<br><br>
+
 <h1 align="middle">Advanced</h1>
 
 ### `:unlock_condition(description, variables, check_for_unlock)`
 Makes the Joker require unlocking and defines the unlock condition.
 - `description: string[]` - In-game description of the unlock condition, with each list element being a new line. Has analogical structure to [joker description](https://github.com/Aurif/balatro-ABC/wiki/Joker#descriptiondescription).
 - `variables: {[string]: string|number|ABC.VAR}` - Variables to use for the unlock condition, mostly useful for localization. Has analogical structure to [joker variables](https://github.com/Aurif/balatro-ABC/wiki/Joker#variablesvariables).
-- `check_for_unlock: fun(self, args, ABCU: ABC.CalculateUtilUnlock): nil|boolean` - The check_for_unlock function. If this function returns `true`, the card will become unlocked. The second parameter (`args`) is the context of the check, the third (`ABCU`) is the calculate util with variables provided earlier.
+- `check_for_unlock: fun(self, args, ABCU: ABC.CalculateUtilUnlock): nil|boolean` - The check_for_unlock function. If this function returns `true`, the card will become unlocked. The second parameter (`args`) is the context of the check, the third (`ABCU`) is the [CalculateUtil](https://github.com/Aurif/balatro-ABC/wiki/CalculateUtil) with variables provided earlier.
 
 [Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/checkered_joker.lua)
 <br><br>

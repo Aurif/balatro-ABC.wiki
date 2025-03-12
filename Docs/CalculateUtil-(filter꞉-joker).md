@@ -58,6 +58,7 @@
 <tr><td align="middle" width="44px"><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/></a></td><td><a href="#do_joker_destroyjoker-force--was_destroyed" title="Destroys a given joker."><code>:do_joker_destroy(joker, force?) : was_destroyed</code></a></td> <td>Destroys a given joker.</td></tr>
 <tr><td align="middle" width="44px"><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/></a></td><td><a href="#do_probability_addprob" title="Adds a given value to all probabilities."><code>:do_probability_add(prob)</code></a></td> <td>Adds a given value to all probabilities.</td></tr>
 <tr><td align="middle" width="44px"><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/></a></td><td><a href="#do_probability_multiplyx_prob" title="Multiplies all probabilities by a given value."><code>:do_probability_multiply(x_prob)</code></a></td> <td>Multiplies all probabilities by a given value.</td></tr>
+<tr><td align="middle" width="44px"><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/></a></td><td><a href="#do_card_bonus_permanent_addcard-bonus-value" title="Adds a permanent bonus to a given card."><code>:do_card_bonus_permanent_add(card, bonus, value)</code></a></td> <td>Adds a permanent bonus to a given card.</td></tr>
 </tbody>
 
 <thead><tr><th colspan="3"><h3>Getters</h3></th></tr></thead>
@@ -290,6 +291,16 @@ Multiplies all probabilities by a given value.
 - `x_prob: number` - Value to multiply the probabilities by.
 
 [Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/the_house.lua)
+<br><br>
+
+### `:do_card_bonus_permanent_add(card, bonus, value)`<span><table align="right"><td><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></a></td></table></span>
+
+Adds a permanent bonus to a given card.
+- `card: Card` - Card to apply the bonus to.
+- `bonus: EnumPermaBonus` - Type of bonus to add, possible values are: `chips_add`, `mult_add`, `chips_multiply`, `mult_multiply`, `chips_add_when_held`, `mult_add_when_held`, `chips_multiply_when_held`, `mult_multiply_when_held`.
+- `value: number` - Value to add to the specified permanent bonus.
+
+[Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/rainbow_joker.lua)
 <br><br>
 
 <h1 align="middle">Getters</h1>
