@@ -55,7 +55,7 @@
 <tr><td align="middle" width="44px"><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/></a></td><td><a href="#do_mult_addmult" title="Scores a given amount of mult."><code>:do_mult_add(mult)</code></a></td> <td>Scores a given amount of mult.</td></tr>
 <tr><td align="middle" width="44px"><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/></a></td><td><a href="#do_mult_multiplyx_mult" title="Applies a mult multiplier."><code>:do_mult_multiply(x_mult)</code></a></td> <td>Applies a mult multiplier.</td></tr>
 <tr><td align="middle" width="44px"><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/></a></td><td><a href="#do_chips_multiplyx_chips" title="Applies a chip multiplier."><code>:do_chips_multiply(x_chips)</code></a></td> <td>Applies a chip multiplier.</td></tr>
-<tr><td align="middle" width="44px"><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/></a></td><td><a href="#do_joker_destroyjoker-force-force--was_destroyed" title="Destroys a given joker."><code>:do_joker_destroy(joker, force, force?) : was_destroyed</code></a></td> <td>Destroys a given joker.</td></tr>
+<tr><td align="middle" width="44px"><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/></a></td><td><a href="#do_joker_destroyjoker-force--was_destroyed" title="Destroys a given joker."><code>:do_joker_destroy(joker, force?) : was_destroyed</code></a></td> <td>Destroys a given joker.</td></tr>
 <tr><td align="middle" width="44px"><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/></a></td><td><a href="#do_probability_addprob" title="Adds a given value to all probabilities."><code>:do_probability_add(prob)</code></a></td> <td>Adds a given value to all probabilities.</td></tr>
 <tr><td align="middle" width="44px"><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/></a></td><td><a href="#do_probability_multiplyx_prob" title="Multiplies all probabilities by a given value."><code>:do_probability_multiply(x_prob)</code></a></td> <td>Multiplies all probabilities by a given value.</td></tr>
 </tbody>
@@ -63,11 +63,11 @@
 <thead><tr><th colspan="3"><h3>Getters</h3></th></tr></thead>
 <tbody>
 <tr><td align="middle" width="44px"><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/></a></td><td><a href="#get_other_jokers--other_jokers" title="Returns other joker cards the player currently has."><code>:get_other_jokers() : other_jokers</code></a></td> <td>Returns other joker cards the player currently has.</td></tr>
-<tr><td align="middle" width="62px"><a href="./CalculateUtil-(filter꞉-unlock)"><img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="absmiddle"/></a><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/></a></td><td><a href="#get_count_intarget-condition-condition--count" title="Returns number of elements in table that match provided criteria."><code>:get_count_in(target, condition, condition?) : count</code></a></td> <td>Returns number of elements in table that match provided criteria.</td></tr>
-<tr><td align="middle" width="62px"><a href="./CalculateUtil-(filter꞉-unlock)"><img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="absmiddle"/></a><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/></a></td><td><a href="#get_count_in_undrawncondition-condition--count" title="Returns number of cards in the undrawn deck that match provided criteria."><code>:get_count_in_undrawn(condition, condition?) : count</code></a></td> <td>Returns number of cards in the undrawn deck that match provided criteria.</td></tr>
-<tr><td align="middle" width="62px"><a href="./CalculateUtil-(filter꞉-unlock)"><img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="absmiddle"/></a><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/></a></td><td><a href="#get_count_in_handcondition-condition--count" title="Returns number of cards in player's hand that match provided criteria."><code>:get_count_in_hand(condition, condition?) : count</code></a></td> <td>Returns number of cards in player's hand that match provided criteria.</td></tr>
-<tr><td align="middle" width="62px"><a href="./CalculateUtil-(filter꞉-unlock)"><img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="absmiddle"/></a><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/></a></td><td><a href="#get_count_in_discardcondition-condition--count" title="Returns number of cards from discarded cards that match provided criteria."><code>:get_count_in_discard(condition, condition?) : count</code></a></td> <td>Returns number of cards from discarded cards that match provided criteria.</td></tr>
-<tr><td align="middle" width="62px"><a href="./CalculateUtil-(filter꞉-unlock)"><img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="absmiddle"/></a><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/></a></td><td><a href="#get_count_in_deckcondition-condition--count" title="Returns number of cards in the whole deck that match provided criteria."><code>:get_count_in_deck(condition, condition?) : count</code></a></td> <td>Returns number of cards in the whole deck that match provided criteria.</td></tr>
+<tr><td align="middle" width="62px"><a href="./CalculateUtil-(filter꞉-unlock)"><img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="absmiddle"/></a><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/></a></td><td><a href="#get_count_intarget-condition--count" title="Returns number of elements in table that match provided criteria."><code>:get_count_in(target, condition?) : count</code></a></td> <td>Returns number of elements in table that match provided criteria.</td></tr>
+<tr><td align="middle" width="62px"><a href="./CalculateUtil-(filter꞉-unlock)"><img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="absmiddle"/></a><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/></a></td><td><a href="#get_count_in_undrawncondition--count" title="Returns number of cards in the undrawn deck that match provided criteria."><code>:get_count_in_undrawn(condition?) : count</code></a></td> <td>Returns number of cards in the undrawn deck that match provided criteria.</td></tr>
+<tr><td align="middle" width="62px"><a href="./CalculateUtil-(filter꞉-unlock)"><img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="absmiddle"/></a><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/></a></td><td><a href="#get_count_in_handcondition--count" title="Returns number of cards in player's hand that match provided criteria."><code>:get_count_in_hand(condition?) : count</code></a></td> <td>Returns number of cards in player's hand that match provided criteria.</td></tr>
+<tr><td align="middle" width="62px"><a href="./CalculateUtil-(filter꞉-unlock)"><img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="absmiddle"/></a><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/></a></td><td><a href="#get_count_in_discardcondition--count" title="Returns number of cards from discarded cards that match provided criteria."><code>:get_count_in_discard(condition?) : count</code></a></td> <td>Returns number of cards from discarded cards that match provided criteria.</td></tr>
+<tr><td align="middle" width="62px"><a href="./CalculateUtil-(filter꞉-unlock)"><img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="absmiddle"/></a><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/></a></td><td><a href="#get_count_in_deckcondition--count" title="Returns number of cards in the whole deck that match provided criteria."><code>:get_count_in_deck(condition?) : count</code></a></td> <td>Returns number of cards in the whole deck that match provided criteria.</td></tr>
 </tbody>
 </table>
 
@@ -266,11 +266,10 @@ Applies a chip multiplier.
 [Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/high_contrast_joker.lua)
 <br><br>
 
-### `:do_joker_destroy(joker, force, force?) : was_destroyed`<span><table align="right"><td><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></a></td></table></span>
+### `:do_joker_destroy(joker, force?) : was_destroyed`<span><table align="right"><td><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></a></td></table></span>
 
 Destroys a given joker.
 - `joker: SMODS.Joker` - Joker to destroy.
-- `force: unknown`
 - `force?: boolean` - If true, will destroy the joker even if it's eternal.
 - returns `was_destroyed: boolean` - True if the joker was succesfully destroyed, false otherwise (for example, it was eternal or it was already being destroyed)
 
@@ -303,43 +302,38 @@ Returns other joker cards the player currently has.
 [Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/mutually_assured_destruction.lua)
 <br><br>
 
-### `:get_count_in(target, condition, condition?) : count`<span><table align="right"><td><a href="./CalculateUtil-(filter꞉-unlock)"><img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="top"/></a><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></a></td></table></span>
+### `:get_count_in(target, condition?) : count`<span><table align="right"><td><a href="./CalculateUtil-(filter꞉-unlock)"><img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="top"/></a><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></a></td></table></span>
 
 Returns number of elements in table that match provided criteria.
 - `target: table` - Target table to count in.
-- `condition: unknown`
 - `condition?: fun(el): boolean` - Condition to use during counting. If not provided, will return size of the table.
 - returns `count: integer` - Number of elements that match the criteria.
 <br><br>
 
-### `:get_count_in_undrawn(condition, condition?) : count`<span><table align="right"><td><a href="./CalculateUtil-(filter꞉-unlock)"><img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="top"/></a><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></a></td></table></span>
+### `:get_count_in_undrawn(condition?) : count`<span><table align="right"><td><a href="./CalculateUtil-(filter꞉-unlock)"><img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="top"/></a><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></a></td></table></span>
 
 Returns number of cards in the undrawn deck that match provided criteria.
-- `condition: unknown`
 - `condition?: fun(el: Card): boolean` - Condition to use during counting. If not provided, will return the number of cards.
 - returns `count: integer` - Number of elements that match the criteria.
 <br><br>
 
-### `:get_count_in_hand(condition, condition?) : count`<span><table align="right"><td><a href="./CalculateUtil-(filter꞉-unlock)"><img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="top"/></a><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></a></td></table></span>
+### `:get_count_in_hand(condition?) : count`<span><table align="right"><td><a href="./CalculateUtil-(filter꞉-unlock)"><img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="top"/></a><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></a></td></table></span>
 
 Returns number of cards in player's hand that match provided criteria.
-- `condition: unknown`
 - `condition?: fun(el: Card): boolean` - Condition to use during counting. If not provided, will return the number of cards.
 - returns `count: integer` - Number of elements that match the criteria.
 <br><br>
 
-### `:get_count_in_discard(condition, condition?) : count`<span><table align="right"><td><a href="./CalculateUtil-(filter꞉-unlock)"><img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="top"/></a><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></a></td></table></span>
+### `:get_count_in_discard(condition?) : count`<span><table align="right"><td><a href="./CalculateUtil-(filter꞉-unlock)"><img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="top"/></a><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></a></td></table></span>
 
 Returns number of cards from discarded cards that match provided criteria.
-- `condition: unknown`
 - `condition?: fun(el: Card): boolean` - Condition to use during counting. If not provided, will return the number of cards.
 - returns `count: integer` - Number of elements that match the criteria.
 <br><br>
 
-### `:get_count_in_deck(condition, condition?) : count`<span><table align="right"><td><a href="./CalculateUtil-(filter꞉-unlock)"><img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="top"/></a><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></a></td></table></span>
+### `:get_count_in_deck(condition?) : count`<span><table align="right"><td><a href="./CalculateUtil-(filter꞉-unlock)"><img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="top"/></a><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></a></td></table></span>
 
 Returns number of cards in the whole deck that match provided criteria.
-- `condition: unknown`
 - `condition?: fun(el: Card): boolean` - Condition to use during counting. If not provided, will return the number of cards.
 - returns `count: integer` - Number of elements that match the criteria.
 <br><br>

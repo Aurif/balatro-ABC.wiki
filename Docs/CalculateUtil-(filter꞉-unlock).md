@@ -13,11 +13,11 @@
 
 <thead><tr><th colspan="3"><h3>Getters</h3></th></tr></thead>
 <tbody>
-<tr><td align="middle" width="44px"><a href="./CalculateUtil-(filter꞉-unlock)"><img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="absmiddle"/></a></td><td><a href="#get_count_intarget-condition-condition--count" title="Returns number of elements in table that match provided criteria."><code>:get_count_in(target, condition, condition?) : count</code></a></td> <td>Returns number of elements in table that match provided criteria.</td></tr>
-<tr><td align="middle" width="44px"><a href="./CalculateUtil-(filter꞉-unlock)"><img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="absmiddle"/></a></td><td><a href="#get_count_in_undrawncondition-condition--count" title="Returns number of cards in the undrawn deck that match provided criteria."><code>:get_count_in_undrawn(condition, condition?) : count</code></a></td> <td>Returns number of cards in the undrawn deck that match provided criteria.</td></tr>
-<tr><td align="middle" width="44px"><a href="./CalculateUtil-(filter꞉-unlock)"><img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="absmiddle"/></a></td><td><a href="#get_count_in_handcondition-condition--count" title="Returns number of cards in player's hand that match provided criteria."><code>:get_count_in_hand(condition, condition?) : count</code></a></td> <td>Returns number of cards in player's hand that match provided criteria.</td></tr>
-<tr><td align="middle" width="44px"><a href="./CalculateUtil-(filter꞉-unlock)"><img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="absmiddle"/></a></td><td><a href="#get_count_in_discardcondition-condition--count" title="Returns number of cards from discarded cards that match provided criteria."><code>:get_count_in_discard(condition, condition?) : count</code></a></td> <td>Returns number of cards from discarded cards that match provided criteria.</td></tr>
-<tr><td align="middle" width="44px"><a href="./CalculateUtil-(filter꞉-unlock)"><img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="absmiddle"/></a></td><td><a href="#get_count_in_deckcondition-condition--count" title="Returns number of cards in the whole deck that match provided criteria."><code>:get_count_in_deck(condition, condition?) : count</code></a></td> <td>Returns number of cards in the whole deck that match provided criteria.</td></tr>
+<tr><td align="middle" width="44px"><a href="./CalculateUtil-(filter꞉-unlock)"><img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="absmiddle"/></a></td><td><a href="#get_count_intarget-condition--count" title="Returns number of elements in table that match provided criteria."><code>:get_count_in(target, condition?) : count</code></a></td> <td>Returns number of elements in table that match provided criteria.</td></tr>
+<tr><td align="middle" width="44px"><a href="./CalculateUtil-(filter꞉-unlock)"><img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="absmiddle"/></a></td><td><a href="#get_count_in_undrawncondition--count" title="Returns number of cards in the undrawn deck that match provided criteria."><code>:get_count_in_undrawn(condition?) : count</code></a></td> <td>Returns number of cards in the undrawn deck that match provided criteria.</td></tr>
+<tr><td align="middle" width="44px"><a href="./CalculateUtil-(filter꞉-unlock)"><img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="absmiddle"/></a></td><td><a href="#get_count_in_handcondition--count" title="Returns number of cards in player's hand that match provided criteria."><code>:get_count_in_hand(condition?) : count</code></a></td> <td>Returns number of cards in player's hand that match provided criteria.</td></tr>
+<tr><td align="middle" width="44px"><a href="./CalculateUtil-(filter꞉-unlock)"><img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="absmiddle"/></a></td><td><a href="#get_count_in_discardcondition--count" title="Returns number of cards from discarded cards that match provided criteria."><code>:get_count_in_discard(condition?) : count</code></a></td> <td>Returns number of cards from discarded cards that match provided criteria.</td></tr>
+<tr><td align="middle" width="44px"><a href="./CalculateUtil-(filter꞉-unlock)"><img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="absmiddle"/></a></td><td><a href="#get_count_in_deckcondition--count" title="Returns number of cards in the whole deck that match provided criteria."><code>:get_count_in_deck(condition?) : count</code></a></td> <td>Returns number of cards in the whole deck that match provided criteria.</td></tr>
 </tbody>
 </table>
 
@@ -31,43 +31,38 @@ This is a table-like property, variables can be read with `ABCU.vars.suit` and s
 
 <h1 align="middle">Getters</h1>
 
-### `:get_count_in(target, condition, condition?) : count`<span><table align="right"><td><a href="./CalculateUtil-(filter꞉-unlock)"><img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="top"/></a></td></table></span>
+### `:get_count_in(target, condition?) : count`<span><table align="right"><td><a href="./CalculateUtil-(filter꞉-unlock)"><img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="top"/></a></td></table></span>
 
 Returns number of elements in table that match provided criteria.
 - `target: table` - Target table to count in.
-- `condition: unknown`
 - `condition?: fun(el): boolean` - Condition to use during counting. If not provided, will return size of the table.
 - returns `count: integer` - Number of elements that match the criteria.
 <br><br>
 
-### `:get_count_in_undrawn(condition, condition?) : count`<span><table align="right"><td><a href="./CalculateUtil-(filter꞉-unlock)"><img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="top"/></a></td></table></span>
+### `:get_count_in_undrawn(condition?) : count`<span><table align="right"><td><a href="./CalculateUtil-(filter꞉-unlock)"><img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="top"/></a></td></table></span>
 
 Returns number of cards in the undrawn deck that match provided criteria.
-- `condition: unknown`
 - `condition?: fun(el: Card): boolean` - Condition to use during counting. If not provided, will return the number of cards.
 - returns `count: integer` - Number of elements that match the criteria.
 <br><br>
 
-### `:get_count_in_hand(condition, condition?) : count`<span><table align="right"><td><a href="./CalculateUtil-(filter꞉-unlock)"><img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="top"/></a></td></table></span>
+### `:get_count_in_hand(condition?) : count`<span><table align="right"><td><a href="./CalculateUtil-(filter꞉-unlock)"><img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="top"/></a></td></table></span>
 
 Returns number of cards in player's hand that match provided criteria.
-- `condition: unknown`
 - `condition?: fun(el: Card): boolean` - Condition to use during counting. If not provided, will return the number of cards.
 - returns `count: integer` - Number of elements that match the criteria.
 <br><br>
 
-### `:get_count_in_discard(condition, condition?) : count`<span><table align="right"><td><a href="./CalculateUtil-(filter꞉-unlock)"><img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="top"/></a></td></table></span>
+### `:get_count_in_discard(condition?) : count`<span><table align="right"><td><a href="./CalculateUtil-(filter꞉-unlock)"><img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="top"/></a></td></table></span>
 
 Returns number of cards from discarded cards that match provided criteria.
-- `condition: unknown`
 - `condition?: fun(el: Card): boolean` - Condition to use during counting. If not provided, will return the number of cards.
 - returns `count: integer` - Number of elements that match the criteria.
 <br><br>
 
-### `:get_count_in_deck(condition, condition?) : count`<span><table align="right"><td><a href="./CalculateUtil-(filter꞉-unlock)"><img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="top"/></a></td></table></span>
+### `:get_count_in_deck(condition?) : count`<span><table align="right"><td><a href="./CalculateUtil-(filter꞉-unlock)"><img src=".img/sticker__unlock.png" alt="U" title="In unlocks" align="top"/></a></td></table></span>
 
 Returns number of cards in the whole deck that match provided criteria.
-- `condition: unknown`
 - `condition?: fun(el: Card): boolean` - Condition to use during counting. If not provided, will return the number of cards.
 - returns `count: integer` - Number of elements that match the criteria.
 <br><br>
