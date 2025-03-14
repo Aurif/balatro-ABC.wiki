@@ -28,6 +28,11 @@
 <tr><td><a href="#incompat_perishable" title="Prevents this joker from getting the perishable sticker."><code>:incompat_perishable()</code></a></td> <td>Prevents this joker from getting the perishable sticker.</td></tr>
 </tbody>
 
+<thead><tr><th colspan="2"><h3>Customization</h3></th></tr></thead>
+<tbody>
+<tr><td><a href="#costcost" title="Sets the purchase cost of the joker.&#10;Overwrites the default cost from rarity."><code>:cost(cost)</code></a></td> <td>Sets the purchase cost of the joker.</td></tr>
+</tbody>
+
 <thead><tr><th colspan="2"><h3>Advanced</h3></th></tr></thead>
 <tbody>
 <tr><td><a href="#unlock_conditiondescription-variables-check_for_unlock" title="Makes the Joker require unlocking and defines the unlock condition."><code>:unlock_condition(description, variables, check_for_unlock)</code></a></td> <td>Makes the Joker require unlocking and defines the unlock condition.</td></tr>
@@ -137,6 +142,16 @@ Prevents this joker from getting the eternal sticker.
 
 ### `:incompat_perishable()`
 Prevents this joker from getting the perishable sticker.
+<br><br>
+
+<h1 align="middle">Customization</h1>
+
+### `:cost(cost)`
+Sets the purchase cost of the joker.\
+Overwrites the default cost from rarity.
+- `cost: number` - Cost of the joker.
+
+[Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/free_joker.lua)
 <br><br>
 
 <h1 align="middle">Advanced</h1>
