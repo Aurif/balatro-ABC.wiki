@@ -34,6 +34,8 @@
 
 <thead><tr><th colspan="3"><h3>Events - joker</h3></th></tr></thead>
 <tbody>
+<tr><td align="middle" width="44px"><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/></a></td><td><a href="#on_self_setupcallback" title="Triggers before this card is spawned.&#10;If you want to add persistent randomly-initialized variables, this is the place."><code>:on_self_setup(callback)</code></a></td> <td>Triggers before this card is spawned.</td></tr>
+<tr><td align="middle" width="44px"><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/></a></td><td><a href="#on_self_sprite_initcallback" title="Triggers when this card is first rendered.&#10;Can be used for dynamic variable-based sprite modifications."><code>:on_self_sprite_init(callback)</code></a></td> <td>Triggers when this card is first rendered.</td></tr>
 <tr><td align="middle" width="44px"><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/></a></td><td><a href="#on_self_destroyedcallback" title="Triggers when this joker card is destroyed or sold."><code>:on_self_destroyed(callback)</code></a></td> <td>Triggers when this joker card is destroyed or sold.</td></tr>
 </tbody>
 
@@ -56,6 +58,8 @@
 <tr><td align="middle" width="44px"><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/></a></td><td><a href="#do_mult_multiplyx_mult" title="Applies a mult multiplier."><code>:do_mult_multiply(x_mult)</code></a></td> <td>Applies a mult multiplier.</td></tr>
 <tr><td align="middle" width="44px"><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/></a></td><td><a href="#do_chips_multiplyx_chips" title="Applies a chip multiplier."><code>:do_chips_multiply(x_chips)</code></a></td> <td>Applies a chip multiplier.</td></tr>
 <tr><td align="middle" width="44px"><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/></a></td><td><a href="#do_joker_destroyjoker-force--was_destroyed" title="Destroys a given joker."><code>:do_joker_destroy(joker, force?) : was_destroyed</code></a></td> <td>Destroys a given joker.</td></tr>
+<tr><td align="middle" width="44px"><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/></a></td><td><a href="#do_self_destroy--was_destroyed" title="Self-destructs this joker."><code>:do_self_destroy() : was_destroyed</code></a></td> <td>Self-destructs this joker.</td></tr>
+<tr><td align="middle" width="44px"><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/></a></td><td><a href="#do_self_sprite_changepos" title="Changes the sprite of this joker.&#10;This is temporary! Use in combination with on_self_sprite_init for permanent changes."><code>:do_self_sprite_change(pos)</code></a></td> <td>Changes the sprite of this joker.</td></tr>
 <tr><td align="middle" width="44px"><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/></a></td><td><a href="#do_probability_addprob" title="Adds a given value to all probabilities."><code>:do_probability_add(prob)</code></a></td> <td>Adds a given value to all probabilities.</td></tr>
 <tr><td align="middle" width="44px"><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/></a></td><td><a href="#do_probability_multiplyx_prob" title="Multiplies all probabilities by a given value."><code>:do_probability_multiply(x_prob)</code></a></td> <td>Multiplies all probabilities by a given value.</td></tr>
 <tr><td align="middle" width="44px"><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/></a></td><td><a href="#do_card_bonus_permanent_addcard-bonus-value" title="Adds a permanent bonus to a given card."><code>:do_card_bonus_permanent_add(card, bonus, value)</code></a></td> <td>Adds a permanent bonus to a given card.</td></tr>
@@ -191,6 +195,24 @@ Triggers for each drawn card.
 
 <h1 align="middle">Events - joker</h1>
 
+### `:on_self_setup(callback)`<span><table align="right"><td><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></a></td></table></span>
+
+Triggers before this card is spawned.\
+If you want to add persistent randomly-initialized variables, this is the place.
+- `callback: fun(): nil` - Callback to execute
+
+[Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/buffering_joker.lua)
+<br><br>
+
+### `:on_self_sprite_init(callback)`<span><table align="right"><td><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></a></td></table></span>
+
+Triggers when this card is first rendered.\
+Can be used for dynamic variable-based sprite modifications.
+- `callback: fun(): nil` - Callback to execute
+
+[Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/buffering_joker.lua)
+<br><br>
+
 ### `:on_self_destroyed(callback)`<span><table align="right"><td><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></a></td></table></span>
 
 Triggers when this joker card is destroyed or sold.
@@ -275,6 +297,23 @@ Destroys a given joker.
 - returns `was_destroyed: boolean` - True if the joker was succesfully destroyed, false otherwise (for example, it was eternal or it was already being destroyed)
 
 [Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/mutually_assured_destruction.lua)
+<br><br>
+
+### `:do_self_destroy() : was_destroyed`<span><table align="right"><td><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></a></td></table></span>
+
+Self-destructs this joker.
+- returns `was_destroyed: boolean` - True if the joker was succesfully destroyed, false otherwise (for example, it was eternal or it was already being destroyed)
+
+[Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/buffering_joker.lua)
+<br><br>
+
+### `:do_self_sprite_change(pos)`<span><table align="right"><td><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></a></td></table></span>
+
+Changes the sprite of this joker.\
+This is temporary! Use in combination with [`on_self_sprite_init`](https://github.com/Aurif/balatro-ABC/wiki/CalculateUtil#on_self_sprite_initcallback) for permanent changes.
+- `pos: table` - Position in atlas to change the sprite to, in the format of `{x: 0, y: 0}`.
+
+[Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/buffering_joker.lua)
 <br><br>
 
 ### `:do_probability_add(prob)`<span><table align="right"><td><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></a></td></table></span>

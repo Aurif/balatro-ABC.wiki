@@ -138,10 +138,14 @@ Will affect the behaviour of [CalculateUtil](https://github.com/Aurif/balatro-AB
 
 ### `:incompat_eternal()`
 Prevents this joker from getting the eternal sticker.
+
+[Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/placeholder_joker.lua)
 <br><br>
 
 ### `:incompat_perishable()`
 Prevents this joker from getting the perishable sticker.
+
+[Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/buffering_joker.lua)
 <br><br>
 
 <h1 align="middle">Customization</h1>
