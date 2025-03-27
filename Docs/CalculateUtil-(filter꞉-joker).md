@@ -57,6 +57,7 @@
 <tr><td align="middle" width="44px"><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/></a></td><td><a href="#do_mult_addmult" title="Scores a given amount of mult."><code>:do_mult_add(mult)</code></a></td> <td>Scores a given amount of mult.</td></tr>
 <tr><td align="middle" width="44px"><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/></a></td><td><a href="#do_mult_multiplyx_mult" title="Applies a mult multiplier."><code>:do_mult_multiply(x_mult)</code></a></td> <td>Applies a mult multiplier.</td></tr>
 <tr><td align="middle" width="44px"><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/></a></td><td><a href="#do_chips_multiplyx_chips" title="Applies a chip multiplier."><code>:do_chips_multiply(x_chips)</code></a></td> <td>Applies a chip multiplier.</td></tr>
+<tr><td align="middle" width="44px"><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/></a></td><td><a href="#do_joker_sell_value_addjoker-amount" title="Increases the sell value of the given joker."><code>:do_joker_sell_value_add(joker, amount)</code></a></td> <td>Increases the sell value of the given joker.</td></tr>
 <tr><td align="middle" width="44px"><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/></a></td><td><a href="#do_joker_destroyjoker-force--was_destroyed" title="Destroys a given joker."><code>:do_joker_destroy(joker, force?) : was_destroyed</code></a></td> <td>Destroys a given joker.</td></tr>
 <tr><td align="middle" width="44px"><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/></a></td><td><a href="#do_self_destroy--was_destroyed" title="Self-destructs this joker."><code>:do_self_destroy() : was_destroyed</code></a></td> <td>Self-destructs this joker.</td></tr>
 <tr><td align="middle" width="44px"><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="absmiddle"/></a></td><td><a href="#do_self_sprite_changepos" title="Changes the sprite of this joker.&#10;This is temporary! Use in combination with on_self_sprite_init for permanent changes."><code>:do_self_sprite_change(pos)</code></a></td> <td>Changes the sprite of this joker.</td></tr>
@@ -287,6 +288,15 @@ Applies a chip multiplier.
 - `x_chips: number` - Amount to multiply chips by.
 
 [Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/high_contrast_joker.lua)
+<br><br>
+
+### `:do_joker_sell_value_add(joker, amount)`<span><table align="right"><td><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></a></td></table></span>
+
+Increases the sell value of the given joker.
+- `joker: SMODS.Joker` - Joker to increase the sell value of.
+- `amount: integer` - Amount by which to increase the sell value.
+
+[Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/egg_ascended.lua)
 <br><br>
 
 ### `:do_joker_destroy(joker, force?) : was_destroyed`<span><table align="right"><td><a href="./CalculateUtil-(filter꞉-joker)"><img src=".img/sticker__joker.png" alt="J" title="In jokers" align="top"/></a></td></table></span>
