@@ -132,7 +132,7 @@ Automatically sets the default buy price and unlock condition.
 Sets rarity of the joker to **exotic**.\
 Exotic jokers require a two-part sprite.\
 Automatically sets the default buy price.
-- `downgrade_to_legendary?: boolean` - Determines behavaiour when Cryptid is not installed. If true, will instead become a legendary card, if false, won't be registered at all. False by default.
+- `downgrade_to_legendary?: boolean` - Determines behavaiour when [Cryptid](https://github.com/MathIsFun0/Cryptid) is not installed. If true, will instead become a legendary card, if false, won't be registered at all. False by default.
 
 [Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/emicare_camera.lua)
 <br><br>
