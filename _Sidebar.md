@@ -20,12 +20,14 @@
     <p> </p>
     <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Aurif/balatro-ABC/wiki/VARS.Challenge">Challenge</a></p>
     <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Aurif/balatro-ABC/wiki/VARS.Deck">Deck</a></p>
+    <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Aurif/balatro-ABC/wiki/VARS.Edition">Edition</a></p>
     <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Aurif/balatro-ABC/wiki/VARS.Enhancement">Enhancement</a></p>
     <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Aurif/balatro-ABC/wiki/VARS.Joker">Joker</a></p>
     <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Aurif/balatro-ABC/wiki/VARS.PokerHand">PokerHand</a></p>
     <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Aurif/balatro-ABC/wiki/VARS.Probability">Probability</a></p>
     <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Aurif/balatro-ABC/wiki/VARS.Rarity">Rarity</a></p>
     <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Aurif/balatro-ABC/wiki/VARS.Seal">Seal</a></p>
+    <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Aurif/balatro-ABC/wiki/VARS.Sticker">Sticker</a></p>
     <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Aurif/balatro-ABC/wiki/VARS.Suit">Suit</a></p>
     <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Aurif/balatro-ABC/wiki/VARS.Tag">Tag</a></p>
   </details>

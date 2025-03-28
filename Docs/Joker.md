@@ -19,6 +19,7 @@
 <tr><td><a href="#rarity_uncommon" title="Sets rarity of the joker to uncommon.&#10;If no buy price was set, sets it randomly in range [5-7]."><code>:rarity_uncommon()</code></a></td> <td>Sets rarity of the joker to <strong>uncommon</strong>.</td></tr>
 <tr><td><a href="#rarity_rare" title="Sets rarity of the joker to rare.&#10;If no buy price was set, sets it randomly in range [8-10]."><code>:rarity_rare()</code></a></td> <td>Sets rarity of the joker to <strong>rare</strong>.</td></tr>
 <tr><td><a href="#rarity_legendary" title="Sets rarity of the joker to legendary.&#10;Legendary jokers require a two-part sprite.&#10;Automatically sets the default buy price and unlock condition."><code>:rarity_legendary()</code></a></td> <td>Sets rarity of the joker to <strong>legendary</strong>.</td></tr>
+<tr><td><a href="#rarity_exoticdowngrade_to_legendary" title="Sets rarity of the joker to exotic.&#10;Exotic jokers require a two-part sprite.&#10;Automatically sets the default buy price."><code>:rarity_exotic(downgrade_to_legendary?)</code></a></td> <td>Sets rarity of the joker to <strong>exotic</strong>.</td></tr>
 </tbody>
 
 <thead><tr><th colspan="2"><h3>Compatibility flags</h3></th></tr></thead>
@@ -125,6 +126,15 @@ Legendary jokers require a two-part sprite.\
 Automatically sets the default buy price and unlock condition.
 
 [Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/rainbow_joker.lua)
+<br><br>
+
+### `:rarity_exotic(downgrade_to_legendary?)`
+Sets rarity of the joker to **exotic**.\
+Exotic jokers require a two-part sprite.\
+Automatically sets the default buy price.
+- `downgrade_to_legendary?: boolean` - Determines behavaiour when Cryptid is not installed. If true, will instead become a legendary card, if false, won't be registered at all. False by default.
+
+[Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/emicare_camera.lua)
 <br><br>
 
 <h1 align="middle">Compatibility flags</h1>
