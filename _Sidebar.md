@@ -30,6 +30,7 @@
     <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Aurif/balatro-ABC/wiki/VARS.Sticker">Sticker</a></p>
     <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Aurif/balatro-ABC/wiki/VARS.Suit">Suit</a></p>
     <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Aurif/balatro-ABC/wiki/VARS.Tag">Tag</a></p>
+    <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Aurif/balatro-ABC/wiki/VARS.Tarot">Tarot</a></p>
   </details>
 </details>
 </div></h3>

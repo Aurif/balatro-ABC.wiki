@@ -19,6 +19,7 @@
 <tr><td><a href="#rarity_uncommon" title="Sets rarity of the joker to uncommon.&#10;If no buy price was set, sets it randomly in range [5-7]."><code>:rarity_uncommon()</code></a></td> <td>Sets rarity of the joker to <strong>uncommon</strong>.</td></tr>
 <tr><td><a href="#rarity_rare" title="Sets rarity of the joker to rare.&#10;If no buy price was set, sets it randomly in range [8-10]."><code>:rarity_rare()</code></a></td> <td>Sets rarity of the joker to <strong>rare</strong>.</td></tr>
 <tr><td><a href="#rarity_legendary" title="Sets rarity of the joker to legendary.&#10;Legendary jokers require a two-part sprite.&#10;Automatically sets the default buy price and unlock condition."><code>:rarity_legendary()</code></a></td> <td>Sets rarity of the joker to <strong>legendary</strong>.</td></tr>
+<tr><td><a href="#rarity_epicdowngrade_to_rare" title="Sets rarity of the joker to epic.&#10;Automatically sets the default buy price."><code>:rarity_epic(downgrade_to_rare?)</code></a></td> <td>Sets rarity of the joker to <strong>epic</strong>.</td></tr>
 <tr><td><a href="#rarity_exoticdowngrade_to_legendary" title="Sets rarity of the joker to exotic.&#10;Exotic jokers require a two-part sprite.&#10;Automatically sets the default buy price."><code>:rarity_exotic(downgrade_to_legendary?)</code></a></td> <td>Sets rarity of the joker to <strong>exotic</strong>.</td></tr>
 </tbody>
 
@@ -43,7 +44,8 @@
 
 <thead><tr><th colspan="2"><h3>Notes</h3></th></tr></thead>
 <tbody>
-<tr><td><a href="#credit_original_artartist" title="Adds a note crediting the artist of the joker's original sprite."><code>:credit_original_art(artist)</code></a></td> <td>Adds a note crediting the artist of the joker's original sprite.</td></tr>
+<tr><td><a href="#credit_artartist" title="Adds a note crediting the artist of the joker's sprite."><code>:credit_art(artist)</code></a></td> <td>Adds a note crediting the artist of the joker's sprite.</td></tr>
+<tr><td><a href="#credit_original_artartist" title="Adds a note crediting the artist of the joker's original sprite (in case of derived sprites)."><code>:credit_original_art(artist)</code></a></td> <td>Adds a note crediting the artist of the joker's original sprite (in case of derived sprites).</td></tr>
 </tbody>
 
 <thead><tr><th colspan="2"><h3>Debug functions</h3></th></tr></thead>
@@ -128,11 +130,19 @@ Automatically sets the default buy price and unlock condition.
 [Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/rainbow_joker.lua)
 <br><br>
 
+### `:rarity_epic(downgrade_to_rare?)`
+Sets rarity of the joker to **epic**.\
+Automatically sets the default buy price.
+- `downgrade_to_rare?: boolean` - Determines behaviour when [Cryptid](https://github.com/MathIsFun0/Cryptid) is not installed. If true, will instead become a rare card, if false, won't be registered at all. True by default.
+
+[Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/protogen.lua)
+<br><br>
+
 ### `:rarity_exotic(downgrade_to_legendary?)`
 Sets rarity of the joker to **exotic**.\
 Exotic jokers require a two-part sprite.\
 Automatically sets the default buy price.
-- `downgrade_to_legendary?: boolean` - Determines behavaiour when [Cryptid](https://github.com/MathIsFun0/Cryptid) is not installed. If true, will instead become a legendary card, if false, won't be registered at all. False by default.
+- `downgrade_to_legendary?: boolean` - Determines behaviour when [Cryptid](https://github.com/MathIsFun0/Cryptid) is not installed. If true, will instead become a legendary card, if false, won't be registered at all. False by default.
 
 [Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/emicare_camera.lua)
 <br><br>
@@ -197,8 +207,15 @@ Adds other mods as dependency for this joker.\
 
 <h1 align="middle">Notes</h1>
 
+### `:credit_art(artist)`
+Adds a note crediting the artist of the joker's sprite.
+- `artist: string` - Name of the artist to credit
+
+[Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Random-Stuff/jokers/protogen.lua)
+<br><br>
+
 ### `:credit_original_art(artist)`
-Adds a note crediting the artist of the joker's original sprite.
+Adds a note crediting the artist of the joker's original sprite (in case of derived sprites).
 - `artist: string` - Name of the artist to credit
 
 [Example usage](https://github.com/Aurif/balatro-ABC/blob/main/Aris-Evolutions/jokers/j_chart.lua)
