@@ -7,6 +7,7 @@
 <thead><tr><th colspan="2"><h3>Base</h3></th></tr></thead>
 <tbody>
 <tr><td><a href="#ABCVARSPokerHandvalue" title="A variable class representing a poker hand (like Two Pair or High Card)."><code>ABC.VARS.PokerHand(value)</code></a></td> <td>A variable class representing a poker hand (like <code>Two Pair</code> or <code>High Card</code>).</td></tr>
+<tr><td><a href="#randomseed--poker_hand" title="Returns a random poker hand from visible ones."><code>:random(seed) : poker_hand</code></a></td> <td>Returns a random poker hand from visible ones.</td></tr>
 <tr><td><a href="#cards_containcards--contains" title="Returns true if provided set of cards contains this poker hand.&#10;Example: Two Pair contains Two Pair, Pair, and High Card."><code>:cards_contain(cards) : contains</code></a></td> <td>Returns true if provided set of cards contains this poker hand.</td></tr>
 <tr><td><a href="#cards_iscards--match" title="Returns true if provided set of cards scores as this poker hand."><code>:cards_is(cards) : match</code></a></td> <td>Returns true if provided set of cards scores as this poker hand.</td></tr>
 <tr><td><a href="#played_hand_contains--contains" title="Returns true if played hand contains this poker hand.&#10;Example: Two Pair contains Two Pair, Pair, and High Card."><code>:played_hand_contains() : contains</code></a></td> <td>Returns true if played hand contains this poker hand.</td></tr>
@@ -21,6 +22,12 @@
 ### `ABC.VARS.PokerHand(value)`
 A variable class representing a poker hand (like `Two Pair` or `High Card`).
 - `value: string` - Key of the poker hand.
+<br><br>
+
+### `:random(seed) : poker_hand`
+Returns a random poker hand from visible ones.
+- `seed: number` - Seed to use for rng.
+- returns `poker_hand: ABC.VARS.PokerHand` - Randomly picked poker hand.
 <br><br>
 
 ### `:cards_contain(cards) : contains`

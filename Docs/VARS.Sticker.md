@@ -7,6 +7,7 @@
 <thead><tr><th colspan="2"><h3>Base</h3></th></tr></thead>
 <tbody>
 <tr><td><a href="#ABCVARSStickervalue" title="A variable class representing card sticker."><code>ABC.VARS.Sticker(value)</code></a></td> <td>A variable class representing card sticker.</td></tr>
+<tr><td><a href="#randomseed--sticker" title="Returns a random sticker."><code>:random(seed) : sticker</code></a></td> <td>Returns a random sticker.</td></tr>
 <tr><td><a href="#card_setcard--applied" title="Sets sticker of provided card to self, only if the card is compatible with it."><code>:card_set(card) : applied</code></a></td> <td>Sets sticker of provided card to self, only if the card is compatible with it.</td></tr>
 </tbody>
 </table>
@@ -16,6 +17,12 @@
 ### `ABC.VARS.Sticker(value)`
 A variable class representing card sticker.
 - `value: string` - Key of the sticker.
+<br><br>
+
+### `:random(seed) : sticker`
+Returns a random sticker.
+- `seed: number` - Seed to use for rng.
+- returns `sticker: ABC.VARS.Sticker` - Randomly picked sticker.
 <br><br>
 
 ### `:card_set(card) : applied`
